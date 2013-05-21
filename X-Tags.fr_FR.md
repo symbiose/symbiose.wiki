@@ -1,0 +1,34 @@
+[X-Tags](http://x-tags.org) permet de séparer l'interface de votre application de sa logique.
+
+Création d'une interface utilisateur
+====================================
+
+Pour créer une interface, il suffit de créer un fichier HTML **/usr/share/templates/<em>votreApplication</em>/main.html**.
+
+Vous pourrez alors utiliser tous les éléments HTML, mais aussi les widgets de Symbiose.
+
+```html
+<x-window width="300"> <!-- Une fenêtre -->
+   <h1>Ma super fenêtre !</h1> <!-- Titre de la fenêtre -->
+   <p>Hello World !</p>
+</x-window>
+```
+
+Utilisation de widgets
+----------------------
+
+Pour insérer un widget, il vous faut créer une balise ayant pour nom celui du widget précédé de _x-_. Par exemple, pour créer le widget _switchButton_, vous insérerez une balise `<x-switchButton></x-switchButton>`.
+
+Vous pouvez spécifier les options des widgets en tant qu'attributs des balises. Par exemple :
+```html
+<x-window width="300" title="Ma super fenêtre !" resizable maximizable="0"></x-window>
+```
+Ce code créera une fenêtre avec une largeur de 300px, avec comme titre _Ma super fenêtre !_, redimentionnable mais pas maximisable.
+
+Affichage de l'interface utilisateur
+====================================
+
+Pour afficher l'interface, il faudra :
+* charger la bibliothèque X-Tags,
+* charger votre fichier d'interface (fichier HTML décrit plus haut),
+* ouvrir la fenêtre de votre application.
