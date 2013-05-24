@@ -15,7 +15,7 @@ Vous pouvez installer Symbiose sur votre serveur web ou en local (par exemple so
 Créer une application sur Symbiose
 ==================================
 
-[Consultez cette page](Tutorial_Create an application.fr_FR) pour créer une application pour Symbiose.
+[Consultez cette page](Create an application.fr_FR) pour créer une application pour Symbiose.
 
 Contribuer à Symbiose
 =====================
