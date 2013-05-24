@@ -1,20 +1,21 @@
-Pour créer une application pour Symbiose, vous devez seulement savoir coder en **Javascript**. Si ce n'est pas le cas, vous pouvez [apprendre sur le Site du Zéro](http://www.siteduzero.com/tutoriel-3-309961-dynamisez-vos-sites-web-avec-javascript.html).
+Pour créer une application pour Symbiose, vous devez seulement savoir coder en **Javascript** (et éventuellement maîtriser [jQuery](http://jquery.com/)). Si ce n'est pas le cas, vous pouvez [apprendre sur le Site du Zéro](http://www.siteduzero.com/tutoriel-3-309961-dynamisez-vos-sites-web-avec-javascript.html).
 
 La bibliothèque de Symbiose
 ===========================
 
-Pour vous aider a créer des applications pour Symbiose, une **bibliothèque** est disponible. Elle vous permettra de créer des fenêtres, menus, boutons... Cette bibliothèque repose sur [jQuery](http://jquery.com/), une autre bibliothèque qui simplifie le développement en Javascript. Il est également possible d'utiliser [X-Tags](http://x-tags.org/), une initiative de Mozilla pour créer simplement des éléments HTML personnalisés.
+Pour vous aider a créer des applications pour Symbiose, une **bibliothèque** est disponible. Elle vous permettra de créer des fenêtres, menus, boutons... Cette bibliothèque repose sur [jQuery](http://jquery.com/), qui simplifie le développement en Javascript. Il est également possible d'utiliser [X-Tags](http://x-tags.org/), une initiative de Mozilla pour créer simplement des éléments HTML personnalisés.
 
-Chaque élément d'une application (fenêtres, boutons, menus, listes...) est appelé **widget**. Leur manipulation est simple grâce a jQuery et X-Tags.
+Chaque élément d'une application (fenêtres, boutons, menus, listes...) est appelé **widget**. Leur manipulation est simple grâce à jQuery et X-Tags.
 
-Une liste complète des widgets et leur utilisation est [disponible ici](Widget.fr_FR).
+* [Accéder à la liste complète des widgets et leur utilisation](Widget.fr_FR)
+* [Utiliser X-Tags pour créer une application Symbiose en HTML](X-Tags.fr_FR)
 
 Lancez-vous !
 =============
 
 Commencez par créer un fichier Javascript dans votre dossier personnel à l'aide de l’éditeur de fichiers. Pour voir le résultat, il vous suffit de l'ouvrir via l'explorateur de fichiers.
 
-Essayez ensuite de [manipuler les fenêtres](Widget_window.fr_FR) et familiarisez-vous avec les [widgets de Symbiose](Widget.fr_FR). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](Library.fr_FR) servant a gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
+Essayez ensuite de [manipuler les fenêtres](Widget_window.fr_FR) et familiarisez-vous avec les [widgets de Symbiose](Widget.fr_FR). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](Library.fr_FR) servant à gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
 
 Pour simplifier le développement de vos applications, vous pouvez [utiliser X-Tags](X-Tags.fr_FR) qui permet de séparer l'interface utilisateur (widgets) de la logique de l'application.
 
@@ -25,7 +26,7 @@ Une fois que vous avez compris le fonctionnement général, vous pouvez commence
 Créez votre application
 =====================
 
-Vous devez tout d'abord avoir accès a un **webos Symbiose avec les droits d'administrateur** (pour pouvoir tester votre programme), de préférence **en local** (pour pouvoir modifier votre application avec votre éditeur de texte préféré !).
+Vous devez tout d'abord avoir accès à un **webos Symbiose avec les droits d'administrateur** (pour pouvoir tester votre programme), de préférence **en local** (pour pouvoir modifier votre application avec votre éditeur de texte préféré !).
 
 Voici comment devra se découper votre application :
 * _/usr/bin/myapp.js_ : ce fichier sera appelé lors du lancement de votre application.
