@@ -28,7 +28,7 @@ Ce code créera une fenêtre avec une largeur de 300px, avec comme titre _Ma sup
 Exemple complet
 ---------------
 
-Un bon exemple de l'utilisation de X-Tags est l'application _The Widget Factory_. Jetez un coup d'oeil a son code source ici : https://github.com/symbiose/symbiose/blob/master/usr/share/templates/twf/main.html !
+Un bon exemple de l'utilisation de X-Tags est l'application _The Widget Factory_. Jetez un coup d'oeil au [fichier `/usr/share/templates/twf/main.html`](https://github.com/symbiose/symbiose/blob/master/usr/share/templates/twf/main.html) !
 
 Affichage de l'interface utilisateur
 ====================================
