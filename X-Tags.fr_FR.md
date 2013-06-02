@@ -25,6 +25,11 @@ Vous pouvez spécifier les options des widgets en tant qu'attributs des balises.
 ```
 Ce code créera une fenêtre avec une largeur de 300px, avec comme titre _Ma super fenêtre !_, redimentionnable mais pas maximisable.
 
+Exemple complet
+---------------
+
+Un bon exemple de l'utilisation de X-Tags est l'application _The Widget Factory_. Jetez un coup d'oeil a son code source ici : https://github.com/symbiose/symbiose/blob/master/usr/share/templates/twf/main.html !
+
 Affichage de l'interface utilisateur
 ====================================
 
