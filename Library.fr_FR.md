@@ -1,0 +1,1 @@
+> Le wiki est en cours de migration. Une documentation plus complète est disponible a cette adresse : http://symbiose.simonser.fr.nf/wiki/index.php/Widget:Accueil
