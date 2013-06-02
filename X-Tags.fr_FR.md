@@ -32,3 +32,11 @@ Pour afficher l'interface, il faudra :
 * charger la bibliothèque X-Tags,
 * charger votre fichier d'interface (fichier HTML décrit plus haut),
 * ouvrir la fenêtre de votre application.
+
+```
+W.require('/usr/lib/xtag/webos.js', function() { //Chargement de X-Tags
+	W.xtag.loadUI('/lien/vers/le/fichier/html', function(myWindow) { //Chargement du fichier HTML
+		$(myWindow).window('open'); //Ouverture de la fenêtre
+	});
+});
+```
