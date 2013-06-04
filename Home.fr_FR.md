@@ -5,7 +5,9 @@ Bienvenue sur le wiki de Symbiose !
 Tester Symbiose
 ===============
 
-Pour tester Symbiose, rendez-vous sur [la page d'accueil](http://symbiose.fr.cr) et cliquez sur le lien vers la demo.
+Si vous ne savez pas ce qu'est un WebOS, vous pouvez consulter la [courte description de Symbiose](Introducing Symbiose.fr_FR).
+
+Pour tester Symbiose, rendez-vous sur [la page d'accueil](http://symbiose.fr.cr) et cliquez sur le lien vers la _demo_.
 
 Installer Symbiose 
 ==================
