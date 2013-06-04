@@ -12,7 +12,7 @@ Pour tester Symbiose, rendez-vous sur [la page d'accueil](http://symbiose.fr.cr)
 Installer Symbiose 
 ==================
 
-Vous pouvez installer Symbiose sur votre serveur web ou en local (par exemple sous Wamp). Vous pouvez lire le [tutoriel d'installation de Symbiose](http://symbiose.simonser.fr.nf/wiki/index.php/Manuel:Guide_d%27installation). 
+Vous pouvez installer Symbiose sur votre serveur web ou en local (par exemple sous Wamp). Vous pouvez lire le [tutoriel d'installation de Symbiose](Installing.fr_FR). 
 
 Créer une application sur Symbiose
 ==================================
