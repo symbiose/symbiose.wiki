@@ -22,10 +22,10 @@ Créer une application sur Symbiose
 Contribuer à Symbiose
 =====================
 
-Si vous souhaitez en apprendre plus sur Symbiose et contribuer au projet, vous pouvez consulter la [documentation technique](http://symbiose.simonser.fr.nf/wiki/index.php/Documentation:Accueil). Pour toute question sur le projet, contactez $imon par message privé sur le Site du Zéro.
+Si vous souhaitez en apprendre plus sur Symbiose et contribuer au projet, vous pouvez consulter la documentation technique. Pour toute question sur le projet, contactez $imon par message privé sur le Site du Zéro.
 
 N’hésitez pas a faire un don ! Qu'importe la somme, il nous permettra de financer notre serveur web.
 
-[![Faire un don](https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_donate_LG.gif)](http://symbiose.simonser.fr.nf/wiki/index.php/Accueil)
+[![Faire un don](https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X8SVTRW8VFK7S)
 
 Vous êtes compétents en PHP et/ou en JavaScript ? Venez nous aider à rédiger la documentation de Symbiose !
