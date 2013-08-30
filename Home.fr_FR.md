@@ -24,7 +24,7 @@ Contribuer à Symbiose
 
 Si vous souhaitez en apprendre plus sur Symbiose et contribuer au projet, vous pouvez consulter la documentation technique. Pour toute question sur le projet, contactez $imon par message privé sur le Site du Zéro.
 
-N’hésitez pas a faire un don ! Qu'importe la somme, il nous permettra de financer notre serveur web.
+N’hésitez pas a faire un don ! Qu'importe la somme, il nous permettra de financer notre serveur web et payer un certificat SSL.
 
 [![Faire un don](https://www.paypalobjects.com/fr_FR/FR/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X8SVTRW8VFK7S)
 
