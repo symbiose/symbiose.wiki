@@ -1,0 +1,55 @@
+This page is a guide to install Symbiose on your own web server.
+
+Requirements
+============
+
+See the [README file](../blob/master/README.md) for requirements.
+
+Downloading
+===========
+
+Symbiose can be downloaded on Github. You can :
+* Download a precise version, by selecting it [in tags](../tags).
+* [Download the last revision in a _.zip_ archive](../archive/master.zip) or [in a _.tar.gz_ archive](../archive/master.tar.gz), which will include last features but will be less stable.
+
+The second method is recommended because the webos is currently in beta.
+
+If you have a SSH access on your server, you can clone the git repo :
+```bash
+git clone git://github.com/symbiose/symbiose.git
+```
+
+Copying files to the server
+===========================
+
+You can unzip the downloaded archive and send all files to the server, e.g. with [FTP](http://en.wikipedia.org/wiki/fr:File_Transfer_Protocol) using [_Filezilla_](https://filezilla-project.org/).
+
+You must change permissions of some files :
+* chmod _.htaccess_ to **0755**
+* chmod _sbin/_ (and all its files) & _index.php_ to **0755**
+* chmod all other directories (and all their files) to **0777**
+
+If you don't update correctly these permissions, a HTTP 403 or 500 error will be returned when you'll try to access the webos.
+
+> **Warning !** For **non-Apache users** (e.g. Nginx, Lighttp...), you **must** adapt the configuration in the _.htaccess_ file (in particular, URL rewrite rules). You'll find some configuration examples in the root directory.
+
+Now, you could be able to load the webos with your favorite web browser.
+
+Configuration
+=============
+
+Users
+-----
+
+By default, Symbiose includes two users :
+* **demo** (password : _demo_) - can update his files but can't do anything else.
+* **admin** (password : _admin_) - system administrator, he can do everything. 
+
+> **Warning, you must change the _admin_ password!**
+
+You can add/remove users with the _System preferences_ app.
+
+Quotas, limits
+--------------
+
+By default, registration is opened to everyone and there is no quota for disk usage. You can edit these settings in the _System preferences_ app.
