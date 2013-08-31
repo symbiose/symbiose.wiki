@@ -8,19 +8,19 @@ This wiki is also available in :
 Testing Symbiose
 ================
 
-If you don't know what is a WebOS, you can read the [short Symbiose's description](Introducing Symbiose).
+If you don't know what is a WebOS, you can read the [short Symbiose's description](wiki/Introducing Symbiose).
 
 To test Symbiose, go to [the official website](http://symbiose.fr.cr) and click on the demo link.
 
 Installing Symbiose 
 ===================
 
-You can install Symbiose on your own web server or locally (e.g. with Wamp). Read the [installation guide](Installing) !
+You can install Symbiose on your own web server or locally (e.g. with Wamp). Read the [installation guide](wiki/Installing) !
 
 Create a Symbiose app
 =====================
 
-[Check out this page](Create an application) to create a Symbiose app.
+[Check out this page](wiki/Create an application) to create a Symbiose app.
 
 Contribute to Symbiose
 ======================
