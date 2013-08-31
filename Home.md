@@ -1,6 +1,32 @@
 Welcome to the Symbiose wiki !
 
-You can see the french wiki here : http://wiki.symbiose.fr.cr/. That wiki will be soon migrated to Github.
-
-Please select your language :
+This wiki is also available in :
 * [French](wiki/Home.fr_FR)
+
+> This wiki is incomplete. We need your help !
+
+Testing Symbiose
+================
+
+If you don't know what is a WebOS, you can read the [short Symbiose's description](Introducing Symbiose).
+
+To test Symbiose, go to [the official website](http://symbiose.fr.cr) and click on the demo link.
+
+Installing Symbiose 
+===================
+
+You can install Symbiose on your own web server or locally (e.g. with Wamp). Read the [installation guide](Installing) !
+
+Create a Symbiose app
+=====================
+
+[Check out this page](Create an application) to create a Symbiose app.
+
+Contribute to Symbiose
+======================
+
+If you want to know more about Symbiose and contribute to this project, you can read the technical documentation. If you want to ask a question about the project. write to [$imon](https://github.com/simonser).
+
+By me a beer !
+
+[![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X8SVTRW8VFK7S)
