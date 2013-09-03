@@ -22,14 +22,12 @@ git clone git://github.com/symbiose/symbiose.git
 Copying files to the server
 ===========================
 
-You can unzip the downloaded archive and send all files to the server, e.g. with [FTP](http://en.wikipedia.org/wiki/fr:File_Transfer_Protocol) using [_Filezilla_](https://filezilla-project.org/).
+You can unzip the downloaded archive and send all files to the server, e.g. with [FTP](http://en.wikipedia.org/wiki/fr:File_Transfer_Protocol) using [_Filezilla_](https://filezilla-project.org/). Then, chmod all of them to 0777.
 
-You must change permissions of some files :
+If a HTTP 500/403 error occurs, you must change some files' permissions :
 * chmod _.htaccess_ to **0755**
 * chmod _sbin/_ (and all its files) & _index.php_ to **0755**
 * chmod all other directories (and all their files) to **0777**
-
-If you don't update correctly these permissions, a HTTP 403 or 500 error will be returned when you'll try to access the webos.
 
 > **Warning !** For **non-Apache users** (e.g. Nginx, Lighttp...), you **must** adapt the configuration in the _.htaccess_ file (in particular, URL rewrite rules). You'll find some configuration examples in the root directory.
 
