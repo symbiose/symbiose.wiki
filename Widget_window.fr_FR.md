@@ -11,14 +11,18 @@ Paramètres
 ===
 
 * **options** : les options de la fenêtre.
-  * _string_ **title** : le titre de la fenêtre
-  * _string|Webos.Icon_ **icon** : le chemin vers l’icône. Peut être un objet _Webos.Icon_
-  * _boolean_ **closeable** : vrai si la fenêtre ne peut pas être fermée par l'utilisateur
-  * _boolean_ **maximizable** : vrai si la fenêtre ne peut pas être maximisée par l'utilisateur
-  * _boolean_ **hideable** : vrai si la fenêtre ne peut pas être cachée par l'utilisateur
-  * _boolean_ **maximized** : vrai si la fenêtre doit être maximisée a son ouverture
-  * _jQuery_ **parentWindow** : la fenêtre parente
-  * _boolean_ **dialog** : vrai si la fenêtre est une fenêtre de dialogue
+
+Options
+===
+
+* _string_ **title** : le titre de la fenêtre
+* _string|Webos.Icon_ **icon** : le chemin vers l’icône. Peut être un objet _Webos.Icon_
+* _boolean_ **closeable** : vrai si la fenêtre ne peut pas être fermée par l'utilisateur
+* _boolean_ **maximizable** : vrai si la fenêtre ne peut pas être maximisée par l'utilisateur
+* _boolean_ **hideable** : vrai si la fenêtre ne peut pas être cachée par l'utilisateur
+* _boolean_ **maximized** : vrai si la fenêtre doit être maximisée a son ouverture
+* _jQuery_ **parentWindow** : la fenêtre parente
+* _boolean_ **dialog** : vrai si la fenêtre est une fenêtre de dialogue
 
 Valeur de retour
 ===
