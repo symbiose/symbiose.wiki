@@ -15,6 +15,8 @@ Lancez-vous !
 
 Commencez par créer un fichier Javascript dans votre dossier personnel à l'aide de l’éditeur de fichiers. Pour voir le résultat, il vous suffit de l'ouvrir via l'explorateur de fichiers.
 
+Apprenez la syntaxe a utiliser pour [gérer les widgets](Widget.fr_FR).
+
 Essayez ensuite de [manipuler les fenêtres](Widget_window.fr_FR) et familiarisez-vous avec les [widgets de Symbiose](Widget.fr_FR). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](Library.fr_FR) servant à gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
 
 Pour simplifier le développement de vos applications, vous pouvez [utiliser X-Tags](X-Tags.fr_FR) qui permet de séparer l'interface utilisateur (widgets) de la logique de l'application.
