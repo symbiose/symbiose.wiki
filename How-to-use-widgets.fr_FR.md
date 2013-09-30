@@ -1,4 +1,4 @@
-Cette page va vous apprendre a utiliser les [widgets de Symbiose](Widgets.fr_FR). Ceux-ci utilisent le _widget factory_ de jQuery UI, si vous utilisez déjà cet outil vous aurez beaucoup moins de mal a vous familiariser avec les widgets.
+Cette page va vous apprendre a utiliser les [widgets de Symbiose](Widget.fr_FR). Ceux-ci utilisent le _widget factory_ de jQuery UI, si vous utilisez déjà cet outil vous aurez beaucoup moins de mal a vous familiariser avec les widgets.
 
 Construction d'un widget
 ===
