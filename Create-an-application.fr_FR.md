@@ -17,9 +17,11 @@ Commencez par créer un fichier Javascript dans votre dossier personnel à l'aid
 
 Vous devrez [apprendre à utiliser les widgets](How to use widgets.fr_FR). Ensuite, vous pourrez [manipuler les fenêtres](Widget_window.fr_FR) et vous familiariser avec les [widgets de Symbiose](Widget.fr_FR). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](Library.fr_FR) servant à gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
 
+Vous pouvez aussi explorer les [exemples simples d'applications basiques](Application examples.fr_FR).
+
 Pour simplifier le développement de vos applications, vous pouvez [utiliser X-Tags](X-Tags.fr_FR) qui permet de séparer l'interface utilisateur (widgets) de la logique de l'application.
 
-Pour une utilisation en ligne de commande référez-vous à la [page dédiée](Create a CLI application.fr_FR). Vous pouvez aussi explorer les [exemples simples d'applications basiques](Application examples.fr_FR).
+Pour une utilisation en ligne de commande référez-vous à la [page dédiée](Create a CLI application.fr_FR).
 
 Une fois que vous avez compris le fonctionnement général, vous pouvez commencer votre application.
 
