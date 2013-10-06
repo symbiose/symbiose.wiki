@@ -51,3 +51,8 @@ Quotas, limits
 --------------
 
 By default, registration is opened to everyone and there is no quota for disk usage. You can edit these settings in the _System preferences_ app.
+
+And then ?
+----------
+
+After that, you can [add Google Drive support](Adding Google Drive support) if you want.
