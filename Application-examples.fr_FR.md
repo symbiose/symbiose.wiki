@@ -19,7 +19,9 @@ mainWindow.window('open'); //Ouverture de la fenêtre
 Chronomètre
 ===
 
-`ui.html`
+ui.html
+---
+
 ```html
 <x-window title="Chronomètre" resizable="false">
    <div class="timer"></div>
@@ -30,7 +32,9 @@ Chronomètre
 </x-window>
 ```
 
-`main.js`
+main.js
+---
+
 ```js
 W.require('/usr/lib/xtag/webos.js', function() { //Chargement de X-Tags
 	W.xtag.loadUI('ui.html', function(mainWindow) { //Chargement du fichier HTML
@@ -41,18 +45,33 @@ W.require('/usr/lib/xtag/webos.js', function() { //Chargement de X-Tags
 		var isTimerStarted = false, timer = null, start = 0, elapsedTime = 0;
 
 		startStopTimer.click(function() {
-		  if (isTimerStarted) {
-		    start = Date.now();
-            resetTimer.button('option', 'disabled', false);
-            timer = setInterval(function() {
-              elapsedTime += Math.floor(Date.now() - start);
-              timerDisplay.html();
-            }, 500);
-          } else {
-            resetTimer.button('option', 'disabled', true);
-          }
-          
-          isTimerStarted = (!isTimerStarted);
+			if (isTimerStarted) { //Stopper le timer
+				resetTimer.button('option', 'disabled', false);
+				clearInterval(timer);
+			} else { //Démarrer le timer
+				resetTimer.button('option', 'disabled', true);
+
+				start = Date.now();
+				timer = setInterval(function() {
+					elapsedTime += Math.floor(Date.now() - start);
+					timerDisplay.html(elapsedTime);
+				}, 500);
+			}
+
+			isTimerStarted = (!isTimerStarted);
+			startStopTimer.html((isTimerStarted) ? 'Arrêter' : 'Lancer');
+		});
+
+		resetTimer.click(function() {
+			resetTimer.button('option', 'disabled', true);
+
+			if (isTimerStarted) { //Si le chrono est déjà lancé, on l'arrête
+				startStopTimer.click();
+			}
+
+			//On remet le chrono à 0
+			elapsedTime = 0;
+			timerDisplay.html(0);
 		});
 
 		$(myWindow).window('open'); //Ouverture de la fenêtre
