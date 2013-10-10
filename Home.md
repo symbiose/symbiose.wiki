@@ -27,7 +27,7 @@ Contribute to Symbiose
 
 If you want to know more about Symbiose and contribute to this project, you can read the technical documentation. If you want to ask a question about the project. write to [$imon](https://github.com/simonser).
 
-To translate Symbiose, you can [read this page](Translating).
+To translate Symbiose, you can [read this page](wiki/Translating).
 
 By me a beer !
 
