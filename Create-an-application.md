@@ -3,7 +3,7 @@ To create an application for Symbiose, you just have to know how to code in **Ja
 Symbiose's library
 ====
 
-To help you to create apps for Symbiose, a **library** is available. It will enable you to create windows, menus, buttons and so on. This library is based on jQuery, which simplifies development with Javascript. You can use [X-Tags](http://x-tags.org/) which is more simplier to use to create a user interface.
+To help you to create apps for Symbiose, a **library** is available. It will enable you to create windows, menus, buttons and so on. This library is based on jQuery, which simplifies development with Javascript. You can use [X-Tags](http://x-tags.org/) which is more easier to use to create a user interface.
 
 Every element in an application (windows, buttons, menus, lists) is called **widget**. Their manipulation is simple thanks to jQuery and X-Tags.
 
@@ -15,36 +15,36 @@ Get started!
 
 To start, you can create a Javascript file in your private folder with a text editor. To execute your script, you can just open the file with the file explorer.
 
-Next, try to [manipulate windows](Widget_window) and meet [Symbiose's widgets](Widget). You can also throw a glance to the [rest of the library](Library) which allows to manage communication with the server, files & users management and so on.
+Next, you will have to [learn how to use widgets](How to use widgets). Then, try to [manipulate windows](Widget_window) and meet [Symbiose's widgets](Widget). You can also throw a glance to the [rest of the library](Library) which allows to manage communication with the server, files & users management and so on.
 
-* * * 
+You can [check out basic apps examples](Application examples).
 
-Pour simplifier le développement de vos applications, vous pouvez [utiliser X-Tags](X-Tags.fr_FR) qui permet de séparer l'interface utilisateur (widgets) de la logique de l'application.
+To easily create interfaces you can [use X-Tags](X-Tags) which is useful to separate the interface and the app's logic.
 
-Pour une utilisation en ligne de commande référez-vous à la [page dédiée](Create a CLI application.fr_FR). Vous pouvez aussi explorer les [exemples simples d'applications basiques](Application examples.fr_FR).
+For a command-line interface usage, please see [the dedicated page](Create a CLI application).
 
-Une fois que vous avez compris le fonctionnement général, vous pouvez commencer votre application.
+Now, you can begin to create your app.
 
-Créez votre application
-=====================
+Create your application
+===
 
-Vous devez tout d'abord avoir accès à un **webos Symbiose avec les droits d'administrateur** (pour pouvoir tester votre programme), de préférence **en local** (pour pouvoir modifier votre application avec votre éditeur de texte préféré !).
+An admin access to Symbiose is recommended (to test your app), the best is locally (to edit your app's code using your favorite text editor!).
 
-Voici comment devra se découper votre application :
-* _/usr/bin/myapp.js_ : ce fichier sera appelé lors du lancement de votre application.
-* _/usr/lib/myapp/myapp.js_ : si votre application est relativement volumineuse, ce fichier contiendra la bibliothèque de votre application.
-* _/usr/share/applications/myapp.xml_ : le [lanceur](Create a launcher.fr_FR) de votre application
-* _/usr/share/css/myapp/main.css_ : si votre application a besoin d'une feuille de style pour mettre en forme son interface, il sera stocké ici.
-* _/usr/share/icons/applications/48/myapp.png_ : l'icône de votre application, de taille 48 x 48 pixels. Vous pouvez aussi ajouter l'icône sous d'autres tailles dans le dossier approprié (ex: _/usr/share/icons/applications/24/myapp.png_ pour une icône de 24 pixels, etc...).
-* _/usr/share/images/myapp/_ : dossier ou les images de votre applications seront stockées, s'il y en a.
+Here are the main files of you app :
+* _/usr/bin/myapp.js_ : the file which will be called to run your app
+* _/usr/lib/myapp/myapp.js_ : if your app is big, it will contain its library (optionnal)
+* _/usr/share/applications/myapp.xml_ : your app's [launcher](Create a launcher)
+* _/usr/share/css/myapp/main.css_ : if your app needs a stylesheet, put it here (optionnal)
+* _/usr/share/icons/applications/48/myapp.png_ : your app's icon, which must be 48*48 pixels. You can add your icon in other sizes in the proper directory (e.g. _/usr/share/icons/applications/24/myapp.png_ for 24*24)
+* _/usr/share/images/myapp/_ : directory where your app's images must be stored (optionnal)
 
-Déployez votre application
-==========================
+Deploy your application
+===
 
-Vous pouvez très simplement mettre votre application sous forme de paquet, c'est-a-dire d'installeur pour votre application. Il suffit pour cela d'utiliser le _Créateur de paquets Quickly_ disponible dans les dépôts officiels.
+To deploy your app, you can easily package it.
 
-> Attention : Symbiose est sur le point de migrer vers un nouveau système de paquets, appelé [Confiture](/simonser/confiture). Pour en savoir plus sur l'évolution de ce point, voir l'[_issue_ correspondante](../issues/85).
+> Warning: Symbiose is currently migrating to a new package control system, called  [Confiture](/simonser/confiture). For more information : see [#85](../issues/85).
 
-Une fois le paquet créé il faut l'envoyer sur un serveur appelé dépôt. Vous pouvez au choix :
-* Envoyer votre paquet a un geek qui possède déjà un dépôt
-* [Créer votre propre dépôt](Create a repository.fr_FR)
+Once your package created you'll have to upload it to a server called repository. You can :
+* Ask to a repository owner to add your package (e.g. add it to official repositories)
+* [Create your own repository](Create a repository)
