@@ -76,6 +76,18 @@ Events
 * **stylesheetload** : when the window's stylesheet is loaded
 * **changetitle** : when the window's title is changed
 
+Static methods
+===
+
+* $.webos.window.**hideAll**() : hide all windows
+* $.webos.window.**showAll **() : show all windows
+* $.webos.window.**hideOrShowAll**() : hide/show all windows
+* $.webos.window.**getActive**() : get the currently active window
+* $.webos.window.**allToBackground**() : send all windows to background
+* $.webos.window.**allToBackGroundExcluding**( _jQuery_ **excludedWindow** ) : send all windows to background, excluding the specified window
+* _jQuery_ $.webos.window.**getWindows**() : get all windows
+* _jQuery_ $.webos.window.**getWindowById**( _number_ **id** ) : get the window with the specified id
+
 Examples
 ===
 
