@@ -80,9 +80,9 @@ Static methods
 ===
 
 * $.webos.window.**hideAll**() : hide all windows
-* $.webos.window.**showAll **() : show all windows
+* $.webos.window.**showAll**() : show all windows
 * $.webos.window.**hideOrShowAll**() : hide/show all windows
-* $.webos.window.**getActive**() : get the currently active window
+* _jQuery_ $.webos.window.**getActive**() : get the currently active window
 * $.webos.window.**allToBackground**() : send all windows to background
 * $.webos.window.**allToBackGroundExcluding**( _jQuery_ **excludedWindow** ) : send all windows to background, excluding the specified window
 * _jQuery_ $.webos.window.**getWindows**() : get all windows
