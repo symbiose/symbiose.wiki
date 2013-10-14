@@ -1,4 +1,4 @@
-This function returns a **[window](Widget_window)** widget which is a main window of an app.
+This function returns a **[window](Widget_window)** which is a main window of an app.
 
 When the window is closed, the process in which it has been created is stopped.
 
