@@ -3,7 +3,7 @@ This function returns a **[window](Widget_window)** which is an "About" window.
 Description
 ===
 
-> _jQuery_ $.w.<strong>window.about</strong>( _object_ <strong>options</strong> )
+> _jQuery_ $.w.<strong>window.about</strong>( _object_ <strong>data</strong> )
 
 Creates an "About" window.
 
