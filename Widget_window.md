@@ -55,52 +55,50 @@ Methods
 * **center**() : move the window in the center of the screen
 * **loading**( _boolean_ **value** [, _object_ **options** ] ) : define if the window is loading or not. 
 
-* * * 
-
 Événements
 ===
 
-* **beforeopen** : avant l'ouverture de la fenêtre
-* **open** : lors de l'ouverture de la fenêtre
-* **afteropen** : après l'ouverture de la fenêtre
-* **beforeclose** : avant la fermeture de la fenêtre
-* **close** : lors de la fermeture de la fenêtre
-* **afterclose** : après la fermeture de la fenêtre
-* **maximize** : lors de la maximisation de la fenêtre
-* **resize** : lors du redimensionnement de la fenêtre
-* **minimize** : lors de la minimisation de la fenêtre
-* **hide** : lors de la réduction de la fenêtre
-* **show** : lors de la restauration de la fenêtre
-* **toforeground** : lors de la mise en avant-plan de la fenêtre
-* **tobackground** : lors de la mise en arrière-plan de la fenêtre
-* **loadingstart** : lors du début du chargement de la fenêtre
-* **loadingstop** : lors de la fin du chargement de la fenêtre
-* **stylesheetload** : lors du chargement de la feuille de style de la fenêtre
-* **changetitle** : lors du changement du titre de la fenêtre
+* **beforeopen** : before the window is opened
+* **open** : when the window is opened
+* **afteropen** : after the window is opened
+* **beforeclose** : before the window is closed
+* **close** : when the window is closed
+* **afterclose** : after the window is closed
+* **maximize** : when the window is maximized
+* **resize** : when the window is resized
+* **minimize** : when the window is maximized
+* **hide** : when the window is hidden
+* **show** : when the window is shown
+* **toforeground** : when the window is sent to foreground
+* **tobackground** : when the window is sent to background
+* **loadingstart** : when the window is loading
+* **loadingstop** : when the window is loaded
+* **stylesheetload** : when the window's stylesheet is loaded
+* **changetitle** : when the window's title is changed
 
-Exemples
+Examples
 ===
 
-Ouverture d'une fenêtre basique
+Open a basic window
 ---
 
 ```js
 var myWindow = $.w.window({
-   title: 'Test' //Titre
+   title: 'Test' //The window's title
 });
 
-//Contenu de la fenêtre
+//Window's content
 var windowContent = myWindow.window('content');
 windowContent.html('Hello World !');
 
-myWindow.window('open'); //Ouverture de la fenêtre
+myWindow.window('open'); //Now open the window
 ```
 
-Voir aussi...
+See also...
 ===
 
-* [window.main](Widget_window.main.fr_FR) - Une fenêtre principale d'application
-* [window.about](Widget_window.about.fr_FR) - Une fenêtre "A propos"
-* [window.dialog](Widget_window.dialog.fr_FR) - Une boite de dialogue
-* [window.confirm](Widget_window.confirm.fr_FR) - Une boite de dialogue de confirmation
-* [window.messageDialog](Widget_window.messageDialog.fr_FR) - Une boite de dialogue informative
+* [window.main](Widget_window.main) - A main app's window
+* [window.about](Widget_window.about) - An "About" window
+* [window.dialog](Widget_window.dialog) - A dialog
+* [window.confirm](Widget_window.confirm) - A confirm dialog
+* [window.messageDialog](Widget_window.messageDialog) - An information dialog
