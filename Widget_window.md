@@ -55,7 +55,7 @@ Methods
 * **center**() : move the window in the center of the screen
 * **loading**( _boolean_ **value** [, _object_ **options** ] ) : define if the window is loading or not. 
 
-Événements
+Events
 ===
 
 * **beforeopen** : before the window is opened
