@@ -90,3 +90,4 @@ file.readAsText([function(contents) { //Si tout s'est bien passé lors de la lec
    this.stop(); //On arrête le script pour redonner la main à l'utilisateur
 }]);
 ```
+NB: cette commande ne supporte que les chemins relatifs (a partir du dossier courant). Il faudrait le modifier pour supporter les chemins absolus egalement.
