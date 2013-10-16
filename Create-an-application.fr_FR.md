@@ -15,7 +15,7 @@ Lancez-vous !
 
 Commencez par créer un fichier Javascript dans votre dossier personnel à l'aide de l’éditeur de fichiers. Pour voir le résultat, il vous suffit de l'ouvrir via l'explorateur de fichiers.
 
-Vous devrez [apprendre à utiliser les widgets](How to use widgets.fr_FR). Ensuite, vous pourrez [manipuler les fenêtres](Widget_window.fr_FR) et vous familiariser avec les [widgets de Symbiose](Widget.fr_FR). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](JS_Library.fr_FR) servant à gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
+Vous devrez [apprendre à utiliser les widgets](How to use widgets.fr_FR). Ensuite, vous pourrez [manipuler les fenêtres](Widget_window.fr_FR) et vous familiariser avec les [widgets de Symbiose](Widget.fr_FR). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](JS Library.fr_FR) servant à gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
 
 Vous pouvez aussi explorer les [exemples simples d'applications basiques](Application examples.fr_FR).
 
