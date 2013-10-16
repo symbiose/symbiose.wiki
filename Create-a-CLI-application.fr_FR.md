@@ -69,3 +69,24 @@ Bibliothèque
 ---
 
 Vous devrez utiliser la [bibliothèque Javascript](JS_Library.fr_FR) pour communiquer avec le serveur.
+
+Par exemple, voici la commande `cat` :
+```js
+var that = this; //On crée une copie de la variable "this" pour y accéder plus tard
+//Rappel : this correspond au processus courant
+
+var terminal = this.getTerminal();
+
+var filename = args.getParam(0); //On récupère le premier argument
+var currentWorkingDir = terminal.get('location'); //On récupère le dossier courant
+var filepath = currentWorkingDir + '/' + filename; //On détermine le chemin du fichier
+
+var file = Webos.File.get(filepath); //On récupère l'objet correspondant au fichier à l'aide de la bibliothèque
+file.readAsText([function(contents) { //Si tout s'est bien passé lors de la lecture
+   terminal.echo(contents); //On affiche le contenu du fichier
+   this.stop(); //On arrête le script pour redonner la main à l'utilisateur
+}, function(response) { //S'il y a eut une erreur
+   terminal.echo(response.getAllChannels()); //On affiche l'erreur
+   this.stop(); //On arrête le script pour redonner la main à l'utilisateur
+}]);
+```
