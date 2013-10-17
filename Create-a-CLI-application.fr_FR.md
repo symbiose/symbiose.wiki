@@ -1,4 +1,4 @@
-Vous pouvez créer une application en ligne de commande soit en **Javascript** soit en **PHP**.
+Vous pouvez créer une application en ligne de commande soit en **Javascript** soit en **PHP**. Il est cependant conseillé d'utiliser Javascript tant que possible pour des raisons de sécurité.
 
 En PHP
 ===
@@ -75,11 +75,11 @@ Par exemple, voici la commande `cat` :
 var that = this; //On crée une copie de la variable "this" pour y accéder plus tard
 //Rappel : this correspond au processus courant
 
-var terminal = this.getTerminal();
+var terminal = this.getTerminal(), args = terminal.getArguments();
 
 var filename = args.getParam(0); //On récupère le premier argument
 var currentWorkingDir = terminal.get('location'); //On récupère le dossier courant
-var filepath = currentWorkingDir + '/' + filename; //On détermine le chemin du fichier
+var filepath = terminal.absolutePath(filename); //On détermine le chemin du fichier
 
 var file = Webos.File.get(filepath); //On récupère l'objet correspondant au fichier à l'aide de la bibliothèque
 file.readAsText([function(contents) { //Si tout s'est bien passé lors de la lecture
@@ -90,4 +90,3 @@ file.readAsText([function(contents) { //Si tout s'est bien passé lors de la lec
    this.stop(); //On arrête le script pour redonner la main à l'utilisateur
 }]);
 ```
-NB: cette commande ne supporte que les chemins relatifs (a partir du dossier courant). Il faudrait le modifier pour supporter les chemins absolus egalement.
