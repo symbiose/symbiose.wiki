@@ -75,7 +75,7 @@ Par exemple, voici la commande `cat` :
 var that = this; //On crée une copie de la variable "this" pour y accéder plus tard
 //Rappel : this correspond au processus courant
 
-var terminal = this.getTerminal(), args = terminal.getArguments();
+var terminal = this.getTerminal(), args = this.getArguments();
 
 var filename = args.getParam(0); //On récupère le premier argument
 var currentWorkingDir = terminal.get('location'); //On récupère le dossier courant
