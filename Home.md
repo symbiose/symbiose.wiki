@@ -22,6 +22,11 @@ Create a Symbiose app
 
 [Check out this page](wiki/Create an application) to create a Symbiose app.
 
+Useful links:
+
+* [List of all widgets](wiki/Widget)
+* [Javascript library's docs](wiki/JS library)
+
 Contribute to Symbiose
 ======================
 
