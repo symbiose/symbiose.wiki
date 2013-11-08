@@ -57,7 +57,7 @@ WebSocket server
 
 Symbiose can be configured to use a WebSocket server, which is faster than a classic Web server. Moreover, with a WebSocket server, you will be able to create/use an instant messaging app/Skype-like app/screencasting app (these apps are planned but not developed for the moment).
 
-If you use a shared server, maybe you won't be able to start the WebSocket server. But if you have installed Symbiose on your own server or on a dedicated server, you can enable the WebSocket server in _System preferences > WebSocket server > Configuration_.
+If you use a shared server, maybe you won't be able to start the WebSocket server. But if you have installed Symbiose on your own server (or your computer) or on a dedicated server, you can enable the WebSocket server in _System preferences > WebSocket server > Configuration_.
 
 And then ?
 ----------
