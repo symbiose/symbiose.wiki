@@ -52,4 +52,11 @@ Vous pouvez à tout moment ajouter/enlever des utilisateurs via l'application _P
 Quotas, limites
 ---------------
 
-Par défaut, l'inscription sur le serveur est ouverte et il n'y a aucun quota imposé pour l'espace disque des utilisateurs. N'oubliez pas de modifier ces paramètres via l'application _Paramètres système_. 
+Par défaut, l'inscription sur le serveur est ouverte et il n'y a aucun quota imposé pour l'espace disque des utilisateurs. N'oubliez pas de modifier ces paramètres via l'application _Paramètres système_.
+
+Serveur WebSocket
+-----------------
+
+Symbiose peut être configuré pour utiliser un serveur WebSocket, qui est plus rapide qu'un serveur Web classique. De plus, vous pourrez créer/utiliser des applications comme la messagerie instantanée, la vidéoconférence ou le partage d’écran (ces applications sont en développement, mais indisponibles pour le moment).
+
+Si vous êtes sur un serveur mutualisé, vous ne pourrez probablement pas démarrer le serveur WebSocket. Mais si vous utilisez votre propre serveur (ou votre ordinateur) ou un serveur dédié, vous pouvez activer le serveur WebSocket dans _Paramètres système > WebSocket server > Configuration_.
