@@ -3,7 +3,7 @@ This page is a guide to install Symbiose on your own web server.
 Requirements
 ============
 
-See the [README file](../blob/master/README.md) for requirements.
+See the [README file](../blob/master/README.md#software-requirements) for requirements.
 
 Downloading
 ===========
