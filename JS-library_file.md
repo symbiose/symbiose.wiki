@@ -43,9 +43,10 @@ Static methods
  * _Webos.File.MountPoint_ point : the mount point.
  * _Webos.Callback_ **callback** : the callback.
 * _object_ Webos.File.**mountedDevices**() : get a list of mounted devices.
+* _Webos.File.MountPoint_ Webos.File.**getMountData**(_string_ **local**) : get a specific mount point, giving its local path.
+ * _string_ **local** : the mount point's local path.
 
 Undocumented methods :
-* Webos.File.**getMountData**()
 * Webos.File.**umount**()
 * Webos.File.**registerDriver**()
 * Webos.File.**getDriverData**()
