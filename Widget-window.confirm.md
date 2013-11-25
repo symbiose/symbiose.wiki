@@ -10,7 +10,7 @@ Creates an confirm dialog.
 Parameters
 ===
 
-* _object_ **data** : "About" window's data.
+* _object_ **data** : the confirm window's data.
  * _string_ **title** : the window's title
  * _string_ **label** : the dialog's message
  * _string_ **details** : some details displayed after the message
