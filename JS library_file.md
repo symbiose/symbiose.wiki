@@ -1,5 +1,20 @@
 `Webos.File` represents a file.
 
+Listing files in the user's home folder :
+```js
+W.File.listDir('~', [function(files) { //We want to list files in the home folder (which is "~")
+   var list = 'Files : ';
+   for (var i = 0; i < files.length; i++) { //For each file
+      var file = files[i];
+      list += ' '+file.get('basename'); //Add the file to the list
+   }
+   alert(list); //Show the list
+}, function(response) { //An error occured
+   response.triggerError('Cannot list files in folder');
+}]);
+```
+
+
 Since [1.0alpha1](../releases/tag/1.0alpha1).
 
 # Methods
