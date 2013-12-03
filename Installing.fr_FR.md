@@ -54,6 +54,20 @@ Quotas, limites
 
 Par défaut, l'inscription sur le serveur est ouverte et il n'y a aucun quota imposé pour l'espace disque des utilisateurs. N'oubliez pas de modifier ces paramètres via l'application _Paramètres système_.
 
+E-mails
+-------
+
+Par défaut, Symbiose ne peut pas envoyer d'e-mails. Si vous voulez activer cette fonctionnalité (pour par exemple permettre aux utilisateurs de réinitialiser leur mot de passe par e-mail), éditez le fichier `/etc/email.json` et définissez `enable` a `true` :
+```json
+{
+	"enabled":true,
+	"delay":60,
+	"from":"Symbiose <no-reply@symbiose.fr.cr>"
+}
+```
+
+`delay` est le délai minimum entre deux envois d'e-mail vers une même adresse, `from` est l’expéditeur des e-mails.
+
 Serveur WebSocket
 -----------------
 
