@@ -52,6 +52,20 @@ Quotas, limits
 
 By default, registration is opened to everyone and there is no quota for disk usage. You can edit these settings in the _System preferences_ app.
 
+E-mails
+-------
+
+By default, Symbiose cannot send e-mails. If you want to enable this feature (e.g. to allow password resetting by e-mail), edit `/etc/email.json` and set `enable` to `true`:
+```json
+{
+	"enabled":true,
+	"delay":60,
+	"from":"Symbiose <no-reply@symbiose.fr.cr>"
+}
+```
+
+`delay` is the minimal delay between two e-mails for each e-mail address, `from` is the e-mail sender.
+
 WebSocket server
 ----------------
 
