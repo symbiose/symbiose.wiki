@@ -29,7 +29,7 @@ If a HTTP 500/403 error occurs, you must change some files' permissions :
 * chmod _sbin/_ (and all its files) & _index.php_ to **0755**
 * chmod all other directories (and all their files) to **0777**
 
-> **Warning !** For **non-Apache users** (e.g. Nginx, Lighttp...), you **must** adapt the configuration in the _.htaccess_ file (in particular, URL rewrite rules). You'll find some configuration examples in the root directory.
+> **Warning !** For **non-Apache users** (e.g. Nginx, Lighttp...), you **must** adapt the configuration in the _.htaccess_ file for security reasons (in particular, URL rewrite rules). You'll find some configuration examples in the root directory. You can use **http://winginx.com/htaccess** to convert `.htaccess` rules to nginx configuration. ;)
 
 Now, you could be able to load the webos with your favorite web browser.
 
