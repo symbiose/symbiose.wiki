@@ -18,8 +18,8 @@ Installing Symbiose
 You can install Symbiose on your own web server or locally (e.g. with Wamp). Read the [installation guide](wiki/Installing) !
 
 After that, you can :
-* [Add Google Drive support](Adding Google Drive support)
-* [Setup LDAP authentication](LDAP authentication)
+* [Add Google Drive support](wiki/Adding Google Drive support)
+* [Setup LDAP authentication](wiki/LDAP authentication)
 
 Create a Symbiose app
 =====================
