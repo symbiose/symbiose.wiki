@@ -5,6 +5,11 @@ Configuration
 
 It's quite easy to setup LDAP authentication in Symbiose.
 
+Before setting up LDAP
+---
+
+It is recommended to login with an admin account before setting up LDAP in order to grant admin privileges to your LDAP account with this opened session. In fact, LDAP users logging in in the webos don't have any permission by default.
+
 Setup LDAP
 ---
 
@@ -40,5 +45,12 @@ Edit the file `/etc/managers.json` and add this attribute.
 	"user":"ldap"
 }
 ```
+
+Don't try to login for the moment, otherwise the active session will be overwritten.
+
+Granting permissions to your LDAP account
+---
+
+You can now grant admin privileges to your LDAP account with your opened session.
 
 You should be able now to login in Symbiose using your LDAP server.
