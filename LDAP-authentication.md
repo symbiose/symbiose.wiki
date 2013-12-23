@@ -51,6 +51,6 @@ Don't try to login for the moment, otherwise the active session will be overwrit
 Granting permissions to your LDAP account
 ---
 
-You can now grant admin privileges to your LDAP account with your opened session. If you forgot that, don't worry, just remove the line you've added in `/etc/managers.json`, login as admin and re-add the line.
+You can now grant admin privileges to your LDAP account with your opened session (with the _System settings_ app). If you forgot that, don't worry, just remove the line you've added in `/etc/managers.json`, login as admin and re-add the line.
 
 You should be able now to login in Symbiose using your LDAP server.
