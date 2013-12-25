@@ -79,4 +79,4 @@ And then ?
 After that, you can :
 * [Add Google Drive support](Adding Google Drive support)
 * [Configure LDAP authentication](LDAP authentication)
-* [Configure user interfaces](wiki/User interfaces)
+* [Configure user interfaces](User interfaces)
