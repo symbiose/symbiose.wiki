@@ -76,4 +76,7 @@ If you use a shared server, maybe you won't be able to start the WebSocket serve
 And then ?
 ----------
 
-After that, you can [add Google Drive support](Adding Google Drive support) if you want, or [configure LDAP authentication](LDAP authentication).
+After that, you can :
+* [Add Google Drive support](Adding Google Drive support)
+* [Configure LDAP authentication](LDAP authentication)
+* [Configure user interfaces](wiki/User interfaces)
