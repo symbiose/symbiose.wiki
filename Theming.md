@@ -1,0 +1,1 @@
+Themes are stored in `/usr/share/css/themes/` and `/usr/share/images/themes/`.
