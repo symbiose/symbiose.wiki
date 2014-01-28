@@ -1,7 +1,7 @@
 Welcome to the Symbiose wiki !
 
 This wiki is also available in :
-* [French](wiki/Home.fr_FR)
+* [French](wiki/Home.fr_FR) (articles may be outdated !)
 
 > This wiki is incomplete. We need your help !
 
