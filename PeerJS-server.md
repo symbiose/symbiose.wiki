@@ -1,8 +1,14 @@
 A [PeerJS](http://peerjs.com/) server implementation in PHP is currently in development in Symbiose. The PeerJS server runs alongside the WebSocket server, on the same port.
 
+# PeerJS implementation
+
 This implementation is based on the original PeerJS server : https://github.com/peers/peerjs-server. You can see the source code on the branch [`feat-empathy`](https://github.com/symbiose/symbiose/tree/feat-empathy).
 
+Some features are not implemented yet, such as HTTP streaming.
+
 # Server-to-server communication
+
+![PeerJS server-to-server communication](http://symbiose.fr.cr/site/public/img/static/diagrams/peerjs-server.svg)
 
 In order to allow two users connected on two different servers to talk, the PeerJS server implementation supports server-to-server communication.
 
