@@ -15,3 +15,9 @@ Some features are not implemented yet, such as HTTP streaming.
 In order to allow two users connected on two different servers to talk, the PeerJS server implementation supports server-to-server communication.
 
 By example, a user Bob is connected on `webos.example.com` and wants to talk with Alice on the server `webos.symbiose.fr.cr`. Bob can start a new chat session with `alice@webos.symbiose.fr.cr:9000/peerjs`, assuming 9000 is the port on which the WebSocket server runs.
+
+# Multiple peers
+
+> This feature is not implemented for now.
+
+The problem of WebRTC is for chats & calls with a large number of peers. The solution is to implement a p2p-like data sharing: everyone download and uploads simultaneously.
