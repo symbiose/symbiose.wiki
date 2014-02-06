@@ -20,4 +20,4 @@ By example, a user Bob is connected on `webos.example.com` and wants to talk wit
 
 > This feature is not implemented for now.
 
-The problem of WebRTC is for chats & calls with a large number of peers. The solution is to implement a p2p-like data sharing: everyone download and uploads simultaneously.
+The problem of WebRTC is for chats & calls with a large number of peers. The solution is to implement a p2p-like data sharing: everyone downloads and uploads simultaneously.
