@@ -16,6 +16,15 @@ In order to allow two users connected on two different servers to talk, the Peer
 
 By example, a user Bob is connected on `webos.example.com` and wants to talk with Alice on the server `webos.symbiose.fr.cr`. Bob can start a new chat session with `alice@webos.symbiose.fr.cr:9000/peerjs`, assuming 9000 is the port on which the WebSocket server runs.
 
+## Peer address
+
+A peer address is written `peerId[@server[:port][/path][#appName]]`:
+* `peerId`: the peer ID
+* `@server` (optionnal): the server hostname
+* `:port` (optionnal): the server port
+* `/path` (optionnal): the server path
+* `#appName` (optionnal): the application name
+
 # Multiple peers
 
 > This feature is not implemented for now.
