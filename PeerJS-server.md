@@ -18,7 +18,7 @@ By example, a user Bob is connected on `webos.example.com` and wants to talk wit
 
 ## Peer address
 
-A peer address is written `peerId[@server[:port][/path][#appName]]`:
+A peer address is written `peerId[@server[:port][/path]][#appName]`:
 * `peerId`: the peer ID
 * `@server` (optionnal): the server hostname
 * `:port` (optionnal): the server port
