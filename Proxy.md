@@ -1,1 +1,13 @@
-A common problem with the webos' web browser is 
+A common problem with the webos web browser is an error like this:
+> Cannot open page: internal error
+Most of the time that's due to a security restriction set by the browser (not the webos browser, the native one!). Websites like Google, Facebook, Twitter and more don't accept to be displayed in an `iframe`.
+
+The only solution to browse these websites is to set up a proxy.
+
+# PHPProxyImproved
+
+You'll have to download https://github.com/emersion/phproxy-improved and extract it on your server.
+
+Then, you should be able to access your network from the Internet with this proxy.
+
+If you want to use it with Symbiose, open Firefox, click on the cog icon on the top right corner and enable the proxy.
