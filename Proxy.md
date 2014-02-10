@@ -12,4 +12,4 @@ You'll have to download https://github.com/emersion/phproxy-improved and extract
 
 Then, you should be able to access your network from the Internet with this proxy.
 
-If you want to use it with Symbiose, open Firefox, click on the cog icon on the top right corner and enable the proxy.
+If you want to use it with the webos, open the web browser, click on the cog icon on the top right corner and enable the proxy.
