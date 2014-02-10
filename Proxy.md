@@ -1,5 +1,7 @@
 A common problem with the webos web browser is an error like this:
+
 > Cannot open page: internal error
+
 Most of the time that's due to a security restriction set by the browser (not the webos browser, the native one!). Websites like Google, Facebook, Twitter and more don't accept to be displayed in an `iframe`.
 
 The only solution to browse these websites is to set up a proxy.
