@@ -8,7 +8,7 @@ The only solution to browse these websites is to set up a proxy.
 
 # PHPProxyImproved
 
-You'll have to download https://github.com/emersion/phproxy-improved and extract it on your server.
+You'll have to download https://github.com/emersion/phproxy-improved and extract it on your server. That's a fork of PHPProxyImproved which removes unwanted HTTP headers. Thus, installing the original PHPProxyImproved won't work.
 
 Then, you should be able to access your network from the Internet with this proxy.
 
