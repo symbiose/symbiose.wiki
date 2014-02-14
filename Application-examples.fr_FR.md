@@ -77,6 +77,6 @@ W.xtag.loadUI('ui.html', function(mainWindow) { //Chargement du fichier HTML
 		timerDisplay.html(0);
 	});
 
-	$(myWindow).window('open'); //Ouverture de la fenêtre
+	$(mainWindow).window('open'); //Ouverture de la fenêtre
 });
 ```
