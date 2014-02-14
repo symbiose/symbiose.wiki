@@ -5,7 +5,7 @@ Création d'une interface utilisateur
 
 Pour créer une interface, il suffit de créer un fichier HTML **/usr/share/templates/<em>votreApplication</em>/main.html**.
 
-Vous pourrez alors utiliser tous les éléments HTML, mais aussi les [widgets de Symbiose](Widgets).
+Vous pourrez alors utiliser tous les éléments HTML, mais aussi les [widgets de Symbiose](Widget).
 
 ```html
 <x-window width="300"> <!-- Une fenêtre -->
