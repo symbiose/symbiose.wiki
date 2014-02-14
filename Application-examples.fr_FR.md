@@ -16,8 +16,12 @@ windowContent.html('Hello World!'); //On définit le contenu de la fenêtre
 mainWindow.window('open'); //Ouverture de la fenêtre
 ```
 
+Il est préférable d'utiliser [X-Tags](X-Tags.fr_FR) pour l'interface.
+
 Chronomètre
 ===
+
+Dans cet exemple on utilisera [X-Tags](X-Tags.fr_FR) pour l'interface. C'est la méthode conseillée.
 
 ui.html
 ---
