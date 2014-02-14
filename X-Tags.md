@@ -4,7 +4,6 @@
 
 To create a new interface, just create a file named **/usr/share/templates/<em>yourApp</em>/main.html**.
 
-Vous pourrez alors utiliser tous les éléments HTML, mais aussi les widgets de Symbiose.
 You can use all HTML elements, but also [Symbiose's widgets](Widget).
 
 ```html
