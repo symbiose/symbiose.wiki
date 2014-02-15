@@ -36,7 +36,7 @@ Vous devez tout d'abord avoir accès à un **webos Symbiose avec les droits d'ad
 Voici comment devra se découper votre application :
 * _/usr/bin/myapp.js_ : ce fichier sera appelé lors du lancement de votre application.
 * _/usr/lib/myapp/myapp.js_ : si votre application est relativement volumineuse, ce fichier contiendra la bibliothèque de votre application.
-* _/usr/share/applications/myapp.xml_ : le [lanceur](Create a launcher.fr_FR) de votre application
+* _/usr/share/applications/myapp.xml_ : le [lanceur](Create a launcher) de votre application
 * _/usr/share/css/myapp/main.css_ : si votre application a besoin d'une feuille de style pour mettre en forme son interface, il sera stocké ici.
 * _/usr/share/icons/applications/48/myapp.png_ : l'icône de votre application, de taille 48 x 48 pixels. Vous pouvez aussi ajouter l'icône sous d'autres tailles dans le dossier approprié (ex: _/usr/share/icons/applications/24/myapp.png_ pour une icône de 24 pixels, etc...).
 * _/usr/share/images/myapp/_ : dossier ou les images de votre applications seront stockées, s'il y en a.
