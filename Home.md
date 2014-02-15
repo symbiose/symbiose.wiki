@@ -5,6 +5,8 @@ This wiki is also available in :
 
 > This wiki is incomplete. We need your help !
 
+See [pages](wiki/_pages) for a list of all pages on this wiki.
+
 Testing Symbiose
 ================
 
