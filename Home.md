@@ -33,6 +33,7 @@ Useful links:
 
 * [List of all widgets](wiki/Widget)
 * [Javascript library's docs](wiki/JS library)
+* [Directory tree](wiki/Directory tree)
 
 Contribute to Symbiose
 ======================
