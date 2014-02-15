@@ -10,5 +10,5 @@
  * **bin**: apps commands (e.g. can be launched from a terminal)
  * **etc**: apps global config
  * **lib**: apps libraries
- * **share**: apps shared files (HTML, CSS, images, icons, [launchers](Create a launcher), [themes](Theming)...)
+ * **share**: apps shared files (HTML, CSS, images, icons, [launchers](Create a launcher), [themes](Theming), [translations](Translating)...)
 * **var**: variable files (databases, logs...)
