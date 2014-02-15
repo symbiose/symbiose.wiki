@@ -8,10 +8,10 @@ Pour créer une interface, il suffit de créer un fichier HTML **/usr/share/temp
 Vous pourrez alors utiliser tous les éléments HTML, mais aussi les [widgets de Symbiose](Widget).
 
 ```html
-<x-window width="300"> <!-- Une fenêtre -->
+<x-window-main width="300"> <!-- Une fenêtre -->
    <h1>Ma super fenêtre !</h1> <!-- Titre de la fenêtre -->
    <p>Hello World !</p>
-</x-window>
+</x-window-main>
 ```
 
 Utilisation de widgets
@@ -21,7 +21,7 @@ Pour insérer un widget, il vous faut créer une balise ayant pour nom celui du 
 
 Vous pouvez spécifier les options des widgets en tant qu'attributs des balises. Par exemple :
 ```html
-<x-window width="300" title="Ma super fenêtre !" resizable maximizable="0"></x-window>
+<x-window-main width="300" title="Ma super fenêtre !" resizable maximizable="0"></x-window-main>
 ```
 Ce code créera une fenêtre avec une largeur de 300px, avec comme titre _Ma super fenêtre !_, redimentionnable mais pas maximisable.
 
