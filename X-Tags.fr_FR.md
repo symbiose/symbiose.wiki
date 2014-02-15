@@ -38,7 +38,7 @@ Pour afficher l'interface, il faudra :
 * ouvrir la fenêtre de votre application.
 
 ```js
-W.xtag.loadUI('/lien/vers/le/fichier/html', function(myWindow) { //Chargement du fichier HTML
+W.xtag.loadUI('/chemin/vers/le/fichier/html', function(myWindow) { //Chargement du fichier HTML
 	$(myWindow).window('open'); //Ouverture de la fenêtre
 });
 ```
