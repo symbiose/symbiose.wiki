@@ -97,8 +97,8 @@ myWindow.window('open'); //Ouverture de la fenêtre
 Voir aussi...
 ===
 
-* [window.main](Widget_window.main.fr_FR) - Une fenêtre principale d'application
-* [window.about](Widget_window.about.fr_FR) - Une fenêtre "A propos"
-* [window.dialog](Widget_window.dialog.fr_FR) - Une boite de dialogue
-* [window.confirm](Widget_window.confirm.fr_FR) - Une boite de dialogue de confirmation
-* [window.messageDialog](Widget_window.messageDialog.fr_FR) - Une boite de dialogue informative
+* [window.main](Widget_window.main) - Une fenêtre principale d'application
+* [window.about](Widget_window.about) - Une fenêtre "A propos"
+* [window.dialog](Widget_window.dialog) - Une boite de dialogue
+* [window.confirm](Widget_window.confirm) - Une boite de dialogue de confirmation
+* [window.messageDialog](Widget_window.messageDialog) - Une boite de dialogue informative
