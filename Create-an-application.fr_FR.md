@@ -7,7 +7,10 @@ Pour vous aider a créer des applications pour Symbiose, une **bibliothèque** e
 
 Chaque élément d'une application (fenêtres, boutons, menus, listes...) est appelé **widget**. Leur manipulation est simple grâce à jQuery et X-Tags.
 
-* [Accéder à la liste complète des widgets et leur utilisation](Widget.fr_FR)
+* [Apprendre à utiliser les widgets](How to use widgets.fr_FR)
+* [Documentation des widgets](Widget)
+* [Documentation de la bibliothèque](JS Library)
+* [Exemples d'applications basiques](Application examples.fr_FR)
 * [Utiliser X-Tags pour créer une application Symbiose en HTML](X-Tags.fr_FR)
 
 Lancez-vous !
@@ -15,7 +18,7 @@ Lancez-vous !
 
 Commencez par créer un fichier Javascript dans votre dossier personnel à l'aide de l’éditeur de fichiers. Pour voir le résultat, il vous suffit de l'ouvrir via l'explorateur de fichiers.
 
-Vous devrez [apprendre à utiliser les widgets](How to use widgets.fr_FR). Ensuite, vous pourrez [manipuler les fenêtres](Widget_window.fr_FR) et vous familiariser avec les [widgets de Symbiose](Widget.fr_FR). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](JS Library.fr_FR) servant à gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
+Vous devrez [apprendre à utiliser les widgets](How to use widgets.fr_FR). Ensuite, vous pourrez [manipuler les fenêtres](Widget_window.fr_FR) et vous familiariser avec les [widgets de Symbiose](Widget). Vous pouvez aussi jeter un coup d’œil au [reste de la bibliothèque](JS Library) servant à gérer les interactions avec le serveur, manipuler les fichiers et utilisateurs, etc...
 
 Vous pouvez aussi explorer les [exemples simples d'applications basiques](Application examples.fr_FR).
 
@@ -37,14 +40,3 @@ Voici comment devra se découper votre application :
 * _/usr/share/css/myapp/main.css_ : si votre application a besoin d'une feuille de style pour mettre en forme son interface, il sera stocké ici.
 * _/usr/share/icons/applications/48/myapp.png_ : l'icône de votre application, de taille 48 x 48 pixels. Vous pouvez aussi ajouter l'icône sous d'autres tailles dans le dossier approprié (ex: _/usr/share/icons/applications/24/myapp.png_ pour une icône de 24 pixels, etc...).
 * _/usr/share/images/myapp/_ : dossier ou les images de votre applications seront stockées, s'il y en a.
-
-Déployez votre application
-==========================
-
-Vous pouvez très simplement mettre votre application sous forme de paquet, c'est-a-dire d'installeur pour votre application. Il suffit pour cela d'utiliser le _Créateur de paquets Quickly_ disponible dans les dépôts officiels.
-
-> Attention : Symbiose est sur le point de migrer vers un nouveau système de paquets, appelé [Confiture](/simonser/confiture). Pour en savoir plus sur l'évolution de ce point, voir l'[_issue_ correspondante](../issues/85).
-
-Une fois le paquet créé il faut l'envoyer sur un serveur appelé dépôt. Vous pouvez au choix :
-* Envoyer votre paquet a un geek qui possède déjà un dépôt
-* [Créer votre propre dépôt](Create a repository.fr_FR)
