@@ -35,7 +35,7 @@ Utiliser X-Tags
 ### main.js
 
 ```js
-W.xtag.loadUI('/path/to/ui.html', function(mainWindow) { //Chargement du fichier HTML
+W.xtag.loadUI('ui.html', function(mainWindow) { //Chargement du fichier HTML
 	$(mainWindow).window('open'); //Ouverture de la fenêtre
 });
 ```
@@ -62,7 +62,7 @@ main.js
 ---
 
 ```js
-W.xtag.loadUI('/path/to/ui.html', function(mainWindow) { //Chargement du fichier HTML
+W.xtag.loadUI('ui.html', function(mainWindow) { //Chargement du fichier HTML
 	var timerDisplay = $(mainWindow).find('.timer'),
 		startStopTimer = $(mainWindow).find('.startStopTimer'),
 		resetTimer = $(mainWindow).find('.resetTimer');
