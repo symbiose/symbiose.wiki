@@ -37,8 +37,13 @@ Pour afficher l'interface, il faudra :
 * charger votre fichier d'interface (fichier HTML décrit plus haut),
 * ouvrir la fenêtre de votre application.
 
-```
+```js
 W.xtag.loadUI('/lien/vers/le/fichier/html', function(myWindow) { //Chargement du fichier HTML
 	$(myWindow).window('open'); //Ouverture de la fenêtre
 });
 ```
+
+Et ensuite ?
+===
+
+Vous pouvez [consulter des exemples d'applications simples](Application-examples.fr_FR). ;-)
