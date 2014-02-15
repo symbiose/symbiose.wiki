@@ -37,14 +37,3 @@ Here are the main files of you app :
 * _/usr/share/css/myapp/main.css_ : if your app needs a stylesheet, put it here (optionnal)
 * _/usr/share/icons/applications/48/myapp.png_ : your app's icon, which must be 48*48 pixels. You can add your icon in other sizes in the proper directory (e.g. _/usr/share/icons/applications/24/myapp.png_ for 24*24)
 * _/usr/share/images/myapp/_ : directory where your app's images must be stored (optionnal)
-
-Deploy your application
-===
-
-To deploy your app, you can easily package it.
-
-> Warning: Symbiose is currently migrating to a new package control system, called  [Confiture](/simonser/confiture). For more information : see [#85](../issues/85).
-
-Once your package created you'll have to upload it to a server called repository. You can :
-* Ask to a repository owner to add your package (e.g. add it to official repositories)
-* [Create your own repository](Create a repository)
