@@ -49,13 +49,13 @@ ui.html
 ---
 
 ```html
-<x-window title="Chronomètre" resizable="false">
-   <div class="timer"></div>
+<x-window-main title="Chronomètre" resizable="false" width="300" dialog>
+   <h2 class="timer">0</h2>
    <x-buttonContainer>
       <x-button class="startStopTimer">Lancer</x-button>
       <x-button class="resetTimer" disabled>Réinitialiser</x-button>
    </x-buttonContainer>
-</x-window>
+</x-window-main>
 ```
 
 main.js
