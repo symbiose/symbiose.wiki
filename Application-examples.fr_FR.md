@@ -1,6 +1,11 @@
 Hello World !
 ===
 
+Sans utiliser X-Tags
+---
+
+> NB: Il est préférable d'utiliser [X-Tags](X-Tags.fr_FR) pour l'interface de vos applications.
+
 ```js
 //Création d'une nouvelle fenêtre principale
 var mainWindow = $.w.window.main({
@@ -15,8 +20,6 @@ windowContent.html('Hello World!'); //On définit le contenu de la fenêtre
 
 mainWindow.window('open'); //Ouverture de la fenêtre
 ```
-
-Il est préférable d'utiliser [X-Tags](X-Tags.fr_FR) pour l'interface de vos applications.
 
 Utiliser X-Tags
 ---
