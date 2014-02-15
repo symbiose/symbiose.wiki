@@ -63,42 +63,47 @@ main.js
 
 ```js
 W.xtag.loadUI('ui.html', function(mainWindow) { //Chargement du fichier HTML
-	var timerDisplay = $(mainWindow).find('.timer'),
-		startStopTimer = $(mainWindow).find('.startStopTimer'),
-		resetTimer = $(mainWindow).find('.resetTimer');
+    var timerDisplay = $(mainWindow).find('.timer'),
+        startStopTimer = $(mainWindow).find('.startStopTimer'),
+        resetTimer = $(mainWindow).find('.resetTimer');
 
-	var isTimerStarted = false, timer = null, start = 0, elapsedTime = 0;
+    var isTimerStarted = false, timer = null, start = 0, elapsedTime = 0;
 
-	startStopTimer.click(function() {
-		if (isTimerStarted) { //Stopper le timer
-			resetTimer.button('option', 'disabled', false);
-			clearInterval(timer);
-		} else { //Démarrer le timer
-			resetTimer.button('option', 'disabled', true);
+    startStopTimer.click(function() {
+        if (isTimerStarted) { //Stopper le timer
+            resetTimer.button('option', 'disabled', false);
+            clearInterval(timer);
+        } else { //Démarrer le timer
+            resetTimer.button('option', 'disabled', true);
 
-			start = Date.now();
-			timer = setInterval(function() {
-				elapsedTime += Math.floor(Date.now() - start);
-				timerDisplay.html(elapsedTime);
-			}, 500);
-		}
+            start = Date.now();
+            if (elapsedTime) { //Si le chrono a seulement été mis en pause
+                start -= elapsedTime; //On retire le temps déjà écoulé
+            }
 
-		isTimerStarted = (!isTimerStarted);
-		startStopTimer.html((isTimerStarted) ? 'Arrêter' : 'Lancer');
-	});
+            //On démarre le chrono
+            timer = setInterval(function() {
+                elapsedTime  = Math.floor(Date.now() - start);
+                timerDisplay.html(Math.round(elapsedTime / 1000)); //Affichage du temps écoulé
+            }, 500);
+        }
 
-	resetTimer.click(function() {
-		resetTimer.button('option', 'disabled', true);
+        isTimerStarted = (!isTimerStarted);
+        startStopTimer.html((isTimerStarted) ? 'Arrêter' : 'Lancer');
+    });
 
-		if (isTimerStarted) { //Si le chrono est déjà lancé, on l'arrête
-			startStopTimer.click();
-		}
+    resetTimer.click(function() { //Réinitialiser le chrono
+        resetTimer.button('option', 'disabled', true);
 
-		//On remet le chrono à 0
-		elapsedTime = 0;
-		timerDisplay.html(0);
-	});
+        if (isTimerStarted) { //Si le chrono est déjà lancé, on l'arrête
+            startStopTimer.click();
+        }
 
-	$(mainWindow).window('open'); //Ouverture de la fenêtre
+        //On remet le chrono à 0
+        elapsedTime = 0;
+        timerDisplay.html(0);
+    });
+
+    $(mainWindow).window('open'); //Ouverture de la fenêtre
 });
 ```
