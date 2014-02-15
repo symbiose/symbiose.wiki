@@ -21,6 +21,10 @@ Créer une application sur Symbiose
 
 [Consultez cette page](Create an application.fr_FR) pour créer une application pour Symbiose.
 
+* [Widgets](Widgets)
+* [Bibliothèque Javascript](JS library)
+* [Structure des dossiers](Directory tree)
+
 Contribuer à Symbiose
 =====================
 
