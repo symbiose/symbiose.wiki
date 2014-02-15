@@ -68,3 +68,8 @@ mainWindow.on('windowclose', function() { //Lors de la fermeture de la fenêtre 
 
 mainWindow.window('open'); //Ouverture de la fenêtre
 ```
+
+Et ensuite ?
+===
+
+Pensez a [utiliser X-Tags](X-Tags.fr_FR) pour vos interfaces !
