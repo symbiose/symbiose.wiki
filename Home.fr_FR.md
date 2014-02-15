@@ -2,6 +2,8 @@ Bienvenue sur le wiki de Symbiose !
 
 > Ce wiki est encore en cours de rédaction, il est donc incomplet. Votre aide est la bienvenue !
 
+[Voir la liste de toutes les pages](wiki/_pages)
+
 Tester Symbiose
 ===============
 
