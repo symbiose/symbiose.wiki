@@ -18,6 +18,25 @@ mainWindow.window('open'); //Ouverture de la fenêtre
 
 Il est préférable d'utiliser [X-Tags](X-Tags.fr_FR) pour l'interface de vos applications.
 
+Utiliser X-Tags
+---
+
+### ui.html
+
+```html
+<x-window title="Hello World!" width="300">
+   <p>Hello world!</p>
+</x-window>
+```
+
+### main.js
+
+```js
+W.xtag.loadUI('/path/to/ui.html', function(mainWindow) { //Chargement du fichier HTML
+	$(mainWindow).window('open'); //Ouverture de la fenêtre
+});
+```
+
 Chronomètre
 ===
 
@@ -40,7 +59,7 @@ main.js
 ---
 
 ```js
-W.xtag.loadUI('ui.html', function(mainWindow) { //Chargement du fichier HTML
+W.xtag.loadUI('/path/to/ui.html', function(mainWindow) { //Chargement du fichier HTML
 	var timerDisplay = $(mainWindow).find('.timer'),
 		startStopTimer = $(mainWindow).find('.startStopTimer'),
 		resetTimer = $(mainWindow).find('.resetTimer');
