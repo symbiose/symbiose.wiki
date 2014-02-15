@@ -107,3 +107,9 @@ W.xtag.loadUI('ui.html', function(mainWindow) { //Chargement du fichier HTML
     $(mainWindow).window('open'); //Ouverture de la fenêtre
 });
 ```
+
+Liens utiles
+===
+
+* [Documentation des widgets](Widget)
+* [Documentation de la bibliothèque](JS-library)
