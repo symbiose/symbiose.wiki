@@ -6,7 +6,7 @@
 * **home**: users files
 * **lib**: system library (PHP library)
 * **sbin**: PHP scripts handling requests (HTTP, WebSockets...)
-* **usr**: user apps
+* **usr**: user apps (apps executed by normal users)
  * **bin**: apps commands (e.g. can be launched from a terminal)
  * **etc**: apps global config
  * **lib**: apps libraries
