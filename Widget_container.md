@@ -2,6 +2,10 @@ A container.
 
 Child of [$.webos.widget](Widget_widget).
 
+# Options
+
+_This widget hasn't any option._
+
 # Methods
 
 * _jQuery_ **content**() : Get this container's content wrapper.

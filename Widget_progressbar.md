@@ -2,6 +2,11 @@ A progress bar.
 
 Child of [$.webos.container](Widget_container).
 
+# Options
+
+Options:
+ - _Number_ `value`: the progress bar value
+
 # Methods
 
 * _Number_ **value**(**value**) : Get/set this progress bar value.

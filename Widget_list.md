@@ -2,6 +2,13 @@ A list.
 
 Child of [$.webos.container](Widget_container).
 
+# Options
+
+Options:
+ - _Array_ `columns`: the list's columns
+ - _Array_ `buttons`: the list's buttons
+ - _Boolean_ `multipleSelection=true`: true to enable multiple selection
+
 # Methods
 
 * _jQuery_ **addColumn**(**[value]**) : Add a new column.

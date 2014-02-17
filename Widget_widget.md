@@ -1,3 +1,7 @@
+# Options
+
+The widget's options.
+
 # Methods
 
 * _Number_ **id**() : Get this widget's id.

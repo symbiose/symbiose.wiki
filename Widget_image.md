@@ -2,6 +2,14 @@ An image.
 
 Child of [$.webos.widget](Widget_widget).
 
+# Options
+
+Options:
+ - `src`: the image's source path
+ - `title`: the image's title
+ - `loadHidden = true`: load the image even if it is hidden
+ - `animate = false`: animate when the image is loaded
+
 # Methods
 
 * **load**() : Load the image.

@@ -2,6 +2,13 @@ An icons list item.
 
 Child of [$.webos.container](Widget_container).
 
+# Options
+
+Options:
+ - `icon`: the icon's name
+ - `title`: the item's title
+ - `active`: true if this item is active
+
 # Methods
 
 * **_setIcon**() : @private

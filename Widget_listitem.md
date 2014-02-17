@@ -2,6 +2,11 @@ A list item.
 
 Child of [$.webos.container](Widget_container).
 
+# Options
+
+Options:
+ - _Array_ `columns`: the list's columns
+
 # Methods
 
 * _jQuery_ **addColumn**(**[value]**) : Add a new column.
