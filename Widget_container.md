@@ -1,5 +1,7 @@
 A container.
 
+Child of [$.webos.widget](Widget_widget).
+
 # Methods
 
 * _jQuery_ **content**() : Get this container's content wrapper.

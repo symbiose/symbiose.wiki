@@ -1,5 +1,7 @@
 A list item.
 
+Child of [$.webos.container](Widget_container).
+
 # Methods
 
 * _jQuery_ **addColumn**(**[value]**) : Add a new column.

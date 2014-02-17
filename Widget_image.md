@@ -1,5 +1,7 @@
 An image.
 
+Child of [$.webos.widget](Widget_widget).
+
 # Methods
 
 * **load**() : Load the image.

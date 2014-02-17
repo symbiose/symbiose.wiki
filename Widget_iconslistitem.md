@@ -1,5 +1,7 @@
 An icons list item.
 
+Child of [$.webos.container](Widget_container).
+
 # Methods
 
 * **_setIcon**() : @private

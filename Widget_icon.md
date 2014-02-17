@@ -1,5 +1,7 @@
 An icon.
 
+Child of [$.webos.image](Widget_image).
+
 # Methods
 
 _This class hasn't any method._

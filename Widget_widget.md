@@ -16,6 +16,7 @@
 * _jQuery_ $.webos.widget.**filter**(**element**, **widgetName**) : Filter elements by widget name.
  * _jQuery_ **element** Elements to filter.
  * _String_ **widgetName** The widget's name.
-* $.webos.widget.**get**() : @deprecated Manipulates a large number of elements.
-* $.webos.widget.**listAll**() : @deprecated Manipulates a large number of elements.
-* $.webos.widget.**list**() : @deprecated Use $.webos.widget.listAll() instead.
+* _String_ $.webos.widget.**get**(**element**) : Get an element's widget name.
+ * _jQuery_ **element** The element.
+* _jQuery_ $.webos.widget.**listAll**() : List all widgets.
+* $.webos.widget.**list**() : List all widgets.
