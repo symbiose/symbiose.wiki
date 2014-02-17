@@ -2,7 +2,8 @@ An image.
 
 # Methods
 
-_This class hasn't any method._
+* **load**() : Load the image.
+* _Boolean_ **loaded**() : Check if the image is loaded.
 
 # Static methods
 

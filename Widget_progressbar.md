@@ -2,7 +2,8 @@ A progress bar.
 
 # Methods
 
-_This class hasn't any method._
+* _Number_ **value**(**value**) : Get/set this progress bar value.
+ * _Number_ **value** The new value.
 
 # Static methods
 

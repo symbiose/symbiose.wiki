@@ -1,4 +1,4 @@
-An icon list.
+An icons list.
 
 # Methods
 

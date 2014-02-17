@@ -1,4 +1,4 @@
-An icon list header.
+An icons list header.
 
 # Methods
 

@@ -2,7 +2,7 @@ A button.
 
 # Methods
 
-_This class hasn't any method._
+* **disabled**() : @deprecated Use option `disabled` instead.
 
 # Static methods
 
