@@ -32,12 +32,12 @@ For Apache, it's usually `www-data`, but some Linux distributions uses `apache` 
 You can do it either by using ACL (if your server supports it):
 ````bash
 cd webos
-setfacl -R -m d:u:apache:rwX,u:apache:rwX .
+setfacl -R -m d:u:www-data:rwX,u:www-data:rwX .
 ````
 or by defining apache as the owner of the files:
 ````bash
 cd webos
-chown -R apache .
+chown -R www-data .
 ````
 > **Note:** Although set a 0777 file permission mode will resolve all your permissions problems,
 it's generally considered as a bad practice and can potentially lead to security vulnerability.
