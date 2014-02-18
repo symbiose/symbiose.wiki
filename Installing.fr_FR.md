@@ -24,14 +24,28 @@ Copie des fichiers sur le serveur
 
 Il vous suffit d'extraire l'archive téléchargée puis d'envoyer tous les fichiers sur votre serveur, par exemple avec [FTP](http://en.wikipedia.org/wiki/fr:File_Transfer_Protocol) en utilisant [_Filezilla_](http://filezilla.fr/).
 
-Ensuite, il vous faut éditer les droits de certains fichiers. Pour changer les droits des fichiers avec _Filezilla_, [voir cette page](http://filezilla.fr/filezilla-plus-en-detail/#mise-a-jour-des-permissions-sur-les-fichiers-et-dossiers). Vous devez :
-* mettre le fichier _.htaccess_ à **0755**
-* mettre le dossier _sbin/_ (et tous ses sous-dossiers & sous-fichiers) et le fichier _index.php_ à **0755**
-* mettre tous les autres dossiers (et tous leurs sous-dossiers & sous-fichiers) à **0777**
-
-Si vous ne mettez pas bien ces informations a jour, une erreur HTTP 403 ou 500 vous sera renvoyée quand vous tenterez d’accéder au webos.
-
 > **Attention !** Pour les utilisateurs d'un **serveur Web autre que Apache** (comme Nginx, Lighttp...), il faut **absolument** adapter la configuration du _.htaccess_ à celui-ci (en particulier la réécriture d'URL). Vous trouverez des exemples de configuration dans les fichiers portant le nom des serveurs Web à la racine.
+
+### Attribut les droits au serveur web:
+
+Vous devez ensuite donner les droits de lecture et d'écriture des fichiers de webos à votre serveur web.
+Pour Apache, l'utilisateur associé est généralement `www-data`, mais certaines distributions Linux utilisent `apache` ou encore `www`.
+
+Vous pouvez lui donner ces droits soit en utilisant les ACL (si votre serveur le supporte):
+````bash
+cd webos
+setfacl -R -m d:u:www-data:rwX,u:www-data:rwX .
+````
+Soit en définissant l'utilisateur apache en tant que propriétaire des fichiers:
+````bash
+cd webos
+chown -R www-data .
+````
+
+> **Note:** Bien que définir les permissions sur les fichiers à 0777 résoudrait tout vos problèmes,
+c'est généralement considéré comme une mauvaise pratique et peut conduire à d'éventuelles failles de sécurité.
+
+
 
 A présent, vous devriez pouvoir accéder au webos via votre navigateur webos.
 
