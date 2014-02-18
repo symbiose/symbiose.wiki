@@ -46,4 +46,6 @@ Let's take our example of the method which copies a file. Here is how its permis
 	]
 }
 ```
-The first argument is the source file, it requires the permission `file.write`.
+The first argument is the source file, it requires the permission `file.read`, and `file.write` for the destination file.
+
+TODO: translating `file.read` to `file.{user,system,home}.read`
