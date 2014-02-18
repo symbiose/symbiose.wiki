@@ -12,7 +12,8 @@ Options:
 
 # Methods
 
-* **disabled**() : @deprecated Use option `disabled` instead.
+* **disabled**() : Get/set this button disabled value.
+  **Deprecated**: Use option `disabled` instead..
 
 # Static methods
 

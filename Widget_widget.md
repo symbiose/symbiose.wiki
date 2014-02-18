@@ -12,8 +12,6 @@ The widget's options.
 # Static methods
 
 * _String_ $.webos.widget.**namespace**() : Get the widgets' namespace.
-* _String_ $.webos.widget.**_widgetSelector**(**widgetName**) : Get a widget selector.
- * _String_ **widgetName** The widget's name.
 * _Boolean_ $.webos.widget.**is**(**element**, **widgetName**) : Check if an element if a specified widget or not.
  * _jQuery_ **element** The element which will be tested.
  * _String_ **widgetName** The widget's name.
