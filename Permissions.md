@@ -31,3 +31,19 @@ Thus, permissions can be associated to methods and arguments.
 
 ## Under the hood
 
+Let's take our example of the method which copies a file. Here is how its permissions [are stored in the JSON file](https://github.com/symbiose/symbiose/blob/master/etc/permissions/api/file.json#L38-47):
+```json
+{
+	"executeCopy":[
+		{
+			"argument":0,
+			"permission":"file.read"
+		},
+		{
+			"argument":1,
+			"permission":"file.write"
+		}
+	]
+}
+```
+The first argument is the source file, it requires the permission `file.write`.
