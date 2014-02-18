@@ -12,3 +12,22 @@ Here are a list of permissions in the webos :
 * `user.manage`: manage the current user (set permissions...)
 * `package.read`: read installed packages
 * `package.manage`: install packages
+
+Users have each a set of permissions (see #332 for user groups). These permissions can be changed using _System settings_ app.
+
+# Permissions and controllers
+
+## Quick overview
+
+A controller is a part of the webos HTTP API. A controller contains methods, e.g. the `file` controller has methods to read and write files.
+
+Each method has some restrictions: some methods requires some permissions. These permissions are stored in [`/etc/permissions/api`](https://github.com/symbiose/symbiose/tree/master/etc/permissions/api) (one JSON file by controller).
+
+For example, [`/etc/permissions/api/file.json`](https://github.com/symbiose/symbiose/blob/master/etc/permissions/api/file.json) is containing permissions required for the `file` controller.
+
+Arguments can be specified to methods. Basically, if you want to copy a file, you have to provide the source path and the destination path. Permissions can be required on these arguments. Here, the permission to read the source file and write the destination file.
+
+Thus, permissions can be associated to methods and arguments.
+
+## Under the hood
+
