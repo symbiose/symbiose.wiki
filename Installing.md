@@ -22,16 +22,27 @@ git clone git://github.com/symbiose/symbiose.git
 Copying files to the server
 ===========================
 
-You can unzip the downloaded archive and send all files to the server, e.g. with [FTP](http://en.wikipedia.org/wiki/fr:File_Transfer_Protocol) using [_Filezilla_](https://filezilla-project.org/). Then, chmod all of them to 0777.
-
-If a HTTP 500/403 error occurs, you must change some files' permissions :
-* chmod _.htaccess_ to **0755**
-* chmod _sbin/_ (and all its files) & _index.php_ to **0755**
-* chmod all other directories (and all their files) to **0777**
+You can unzip the downloaded archive and send all files to the server, e.g. with [FTP](http://en.wikipedia.org/wiki/fr:File_Transfer_Protocol) using [_Filezilla_](https://filezilla-project.org/).
 
 > **Warning !** For **non-Apache users** (e.g. Nginx, Lighttp...), you **must** adapt the configuration in the _.htaccess_ file for security reasons (in particular, URL rewrite rules). You'll find some configuration examples in the root directory. You can use **http://winginx.com/htaccess** to convert `.htaccess` rules to nginx configuration. ;)
 
-Now, you could be able to load the webos with your favorite web browser.
+Then, you need to give read and write permissions on files to your web server user.
+For Apache, it's usually `www-data`, but some Linux distributions uses `apache` or `www`.
+
+You can do it either by using ACL (if your server supports it):
+````bash
+cd webos
+setfacl -R -m d:u:apache:rwX,u:apache:rwX .
+````
+or by defining apache as the owner of the files:
+````bash
+cd webos
+chown -R apache .
+````
+> **Note:** Although set a 0777 file permission mode will resolve all your permissions problems,
+it's generally considered as a bad practice and can potentially lead to security vulnerability.
+
+Now, you should be able to load the webos with your favorite web browser.
 
 Configuration
 =============
