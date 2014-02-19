@@ -48,4 +48,4 @@ Let's take our example of the method which copies a file. Here is how its permis
 ```
 The first argument is the source file, it requires the permission `file.read`, and `file.write` for the destination file.
 
-TODO: translating `file.read` to `file.{user,system,home}.read`
+Then, according to the given argument, the permission is translated to be compared with the user's permissions. If the first argument is a file stored in the user's home folder, the permission required to execute the action becomes `file.user.read`, if it is a file in `/home` it becomes `file.home.read` and if it is a system file `file.system.read`. Permissions are finally compared and the method is not executed if the user doesn't have enough permissions to do that.
