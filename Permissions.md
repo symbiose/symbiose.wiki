@@ -13,7 +13,7 @@ Here are a list of permissions in the webos :
 * `package.read`: read installed packages
 * `package.manage`: install packages
 
-Users have each a set of permissions (see #332 for user groups). These permissions can be changed using _System settings_ app.
+Users have each a set of permissions (see [#332](https://github.com/symbiose/symbiose/issues/332) for user groups). These permissions can be changed using _System settings_ app.
 
 # Permissions and controllers
 
