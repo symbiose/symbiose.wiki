@@ -27,7 +27,7 @@ You can unzip the downloaded archive and send all files to the server, e.g. with
 > **Warning !** For **non-Apache users** (e.g. Nginx, Lighttp...), you **must** adapt the configuration in the _.htaccess_ file for security reasons (in particular, URL rewrite rules). You'll find some configuration examples in the root directory. You can use **http://winginx.com/htaccess** to convert `.htaccess` rules to nginx configuration. ;)
 
 Then, you need to give read and write permissions on files to your web server user.
-For Apache, it's usually `www-data`, but some Linux distributions uses `apache` or `www`.
+For Apache, it's usually `www-data`, but some Linux distributions uses `apache`, `www` or `http` (to find out what user Apache is running as, execute `ps aux | egrep '(apache|httpd)'`).
 
 You can do it either by using ACL (if your server supports it):
 ````bash
