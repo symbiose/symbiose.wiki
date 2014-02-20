@@ -31,12 +31,12 @@ For Apache, it's usually `www-data`, but some Linux distributions uses `apache` 
 
 You can do it either by using ACL (if your server supports it):
 ````bash
-cd webos
+cd symbiose
 setfacl -R -m d:u:www-data:rwX,u:www-data:rwX .
 ````
 or by defining apache as the owner of the files:
 ````bash
-cd webos
+cd symbiose
 chown -R www-data .
 ````
 > **Note:** Although set a 0777 file permission mode will resolve all your permissions problems,
