@@ -7,40 +7,33 @@ This wiki is also available in :
 
 See [pages](wiki/_pages) for a list of all pages on this wiki.
 
-Testing Symbiose
-================
+# Testing Symbiose
 
 If you don't know what is a WebOS, you can read the [short Symbiose's description](wiki/Introducing Symbiose).
 
 To test Symbiose, go to [the official website](http://symbiose.fr.cr) and click on the demo link.
 
-Installing Symbiose 
-===================
+# Installing Symbiose 
 
-You can install Symbiose on your own web server or locally (e.g. with Wamp). Read the [installation guide](wiki/Installing) !
+You can install Symbiose on your own web server or locally (e.g. with Wamp). **Read the [installation guide](wiki/Installing) !**
 
 After that, you can :
 * [Add Google Drive support](wiki/Adding Google Drive support)
 * [Setup LDAP authentication](wiki/LDAP authentication)
 * [Configure user interfaces](wiki/User interfaces)
 
-Create a Symbiose app
-=====================
+# Create a Symbiose app
 
-[Check out this page](wiki/Create an application) to create a Symbiose app.
-
-Useful links:
-
+* [How to create an application](wiki/Create an application)
 * [List of all widgets](wiki/Widget)
 * [Javascript library's docs](wiki/JS library)
 * [Directory tree](wiki/Directory tree)
 
-Contribute to Symbiose
-======================
+# Contribute to Symbiose
 
 If you want to know more about Symbiose and contribute to this project, you can read the technical documentation. If you want to ask a question about the project. write to [emersion](https://github.com/emersion).
 
-To translate Symbiose, you can [read this page](wiki/Translating).
+* [Translating](wiki/Translating)
 
 By me a beer !
 
