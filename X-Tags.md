@@ -33,7 +33,7 @@ To show the interface, a javascript file must be created in order to:
 * load the interface file (the HTML file created previously),
 * open your app's window.
 
-```
+```js
 W.xtag.loadUI('/path/to/the/html/file', function(myWindow) { //Load the HTML file
 	$(myWindow).window('open'); //Open the window
 });
