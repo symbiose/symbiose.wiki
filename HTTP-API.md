@@ -1,0 +1,37 @@
+In order to communicate with the server, the client sends requests to the server. Currently, HTTP requests and WebSocket are supported.
+
+# Sending requests
+
+## HTTP requests
+
+URL: `POST /api`
+
+## WebSockets
+
+URL: `/api`
+
+Be careful: you'll have to use the port as set in the configuration file.
+
+## Request data
+
+A request must contain these fields:
+* `module`: the request's module
+* `action`: the request's action
+* `arguments`: arguments. Must be JSON-encoded **and** URI-encoded (see `urlencode()` or `encodeURIComponent()`)
+
+A request can contain these fields too:
+* `user`: the username which will be used to execute the request
+* `password`: the user's password (only if `user` is provided)
+
+# Receiving responses
+
+A response is a JSON-encoded string which contain these fields:
+* `success`: true if there was no error
+* `statusCode`: the response's status code (based on HTTP status codes)
+* `channels`: Unix-like [standard streams](https://en.wikipedia.org/wiki/Standard_streams): object containing outputs associated with their channel number (1 for standard output, 2 for standard error).
+* `out`: main channel, merges all others
+* `data`: object containing plain data
+
+# Modules
+
+You must specify a module name in your request. Each request will be processed by a specific controller. These controllers are stored in [`/lib/ctrl/api`](https://github.com/symbiose/symbiose/tree/master/lib/ctrl/api).
