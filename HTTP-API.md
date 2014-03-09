@@ -18,7 +18,7 @@ Be careful: you'll have to use the port as set in the configuration file.
 A request must contain these fields:
 * `module`: the request's module
 * `action`: the request's action
-* `arguments`: arguments. Must be JSON-encoded **and** URI-encoded (see `urlencode()` or `encodeURIComponent()`)
+* `arguments`: arguments. Must be JSON-encoded **and** URI-encoded (see [`urlencode()`](http://php.net/manual/en/function.urlencode.php) or [`encodeURIComponent()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent))
 
 A request can contain these fields too:
 * `user`: the username which will be used to execute the request
