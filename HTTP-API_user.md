@@ -2,6 +2,24 @@ The module `user` manages registered users.
 
 # Actions
 
+## `canRegister`
+## `canResetPassword`
+## `getList`
+## `getAttributes`
+## `getAttributesByUsername`
+## `getAttribute`
+## `getLogged`
+## `getAuthorizations`
+## `getStats`
+## `connect`
+## `disconnect`
+## `setAttribute`
+## `setMultipleAttributes`
+## `setPassword`
+## `setAuthorizations`
+## `setEnabled`
+## `remove`
+
 ## `create`
 
 Creates a new user.
@@ -11,6 +29,11 @@ Arguments:
 * _Array_ `authsList`: a list of [permissions](Permissions) to grant to the new user.
 
 Returns the new [user's data](#wiki-user).
+
+## `register`
+## `sendResetPasswordRequest`
+## `getTokenByEmail`
+## `resetPassword`
 
 # Data models
 
