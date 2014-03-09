@@ -4,7 +4,8 @@ In order to communicate with the server, the client sends requests to the server
 
 ## HTTP requests
 
-URL: `POST /api`
+* URL: `/api`
+* Method: POST
 
 ## WebSockets
 
