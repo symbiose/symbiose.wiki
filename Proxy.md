@@ -6,7 +6,9 @@ Most of the time that's due to a security restriction set by the browser (not th
 
 The only solution to browse these websites is to set up a proxy.
 
-Another solution in Chromium/Chrome is to install this extension: https://chrome.google.com/webstore/detail/ignore-x-frame-headers/gleekbfjekiniecknbkamfmkohkpodhe
+Another solution:
+* In Firefox, install this extension: https://addons.mozilla.org/en-US/firefox/addon/modify-headers/
+* In Chromium/Chrome, install this extension: https://chrome.google.com/webstore/detail/ignore-x-frame-headers/gleekbfjekiniecknbkamfmkohkpodhe
 
 # PHPProxyImproved
 
