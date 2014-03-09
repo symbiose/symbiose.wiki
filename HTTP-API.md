@@ -36,3 +36,5 @@ A response is a JSON-encoded string which contain these fields:
 # Modules
 
 You must specify a module name in your request. Each request will be processed by a specific controller. These controllers are stored in [`/lib/ctrl/api`](https://github.com/symbiose/symbiose/tree/master/lib/ctrl/api).
+
+If you want to call a controller named `FileController`, the module name will be `file`. If you want to call a method named `executeGetContents`, the action name will be `getContents`.
