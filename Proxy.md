@@ -6,6 +6,8 @@ Most of the time that's due to a security restriction set by the browser (not th
 
 The only solution to browse these websites is to set up a proxy.
 
+Another solution in Chromium/Chrome is to install this extension: https://chrome.google.com/webstore/detail/ignore-x-frame-headers/gleekbfjekiniecknbkamfmkohkpodhe
+
 # PHPProxyImproved
 
 You'll have to download https://github.com/emersion/phproxy-improved and extract it on your server. That's a fork of PHPProxyImproved which removes unwanted HTTP headers. Thus, installing the original PHPProxyImproved won't work.
