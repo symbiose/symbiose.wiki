@@ -1,4 +1,4 @@
-** Empathy** is a messaging and conferencing app.
+**Empathy** is a messaging and conferencing app.
 
 # API specification
 
