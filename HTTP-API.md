@@ -18,7 +18,7 @@ Be careful: you'll have to use the port as set in the configuration file.
 A request must contain these fields:
 * `module`: the request's module
 * `action`: the request's action
-* `arguments`: arguments. Must be JSON-encoded **and** URI-encoded (see [`urlencode()`](http://php.net/manual/en/function.urlencode.php) or [`encodeURIComponent()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent))
+* _object_ `arguments`: arguments. Must be JSON-encoded **and** URI-encoded (see [`urlencode()`](http://php.net/manual/en/function.urlencode.php) or [`encodeURIComponent()`](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/encodeURIComponent))
 
 A request can contain these fields too:
 * `user`: the username which will be used to execute the request
@@ -27,11 +27,11 @@ A request can contain these fields too:
 # Receiving responses
 
 A response is a JSON-encoded string which contain these fields:
-* `success`: true if there was no error
-* `statusCode`: the response's status code (based on HTTP status codes)
-* `channels`: Unix-like [standard streams](https://en.wikipedia.org/wiki/Standard_streams): object containing outputs associated with their channel number (1 for standard output, 2 for standard error).
-* `out`: main channel, merges all others
-* `data`: object containing plain data
+* _boolean_ `success`: true if there was no error
+* _number_ `statusCode`: the response's status code (based on HTTP status codes). `200` is returned if there was no error.
+* _object_ `channels`: Unix-like [standard streams](https://en.wikipedia.org/wiki/Standard_streams): object containing outputs associated with their channel number (1 for standard output, 2 for standard error).
+* _string_ `out`: main channel, merges all others
+* _object_ `data`: object containing plain data
 
 # Modules
 
