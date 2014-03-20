@@ -39,4 +39,5 @@ You must specify a module name in your request. Each request will be processed b
 
 If you want to call a controller named `FileController`, the module name will be `file`. If you want to call a method named `executeGetContents`, the action name will be `getContents`.
 
+* **[file](HTTP-API_file)**: manage files
 * **[user](HTTP-API_user)**: manage registered users
