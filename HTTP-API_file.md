@@ -44,4 +44,13 @@ Errors:
 * `basename`: the file basename (e.g. `myfile.txt`)
 * `realpath`: the file direct path, relative to the current browser location (e.g. `home/demo/Desktop/myfile.txt`)
 * `download_url`: the file download URL
+* `dirname`: the file dirname (e.g. `~/Desktop`)
+* _Number_ `atime`: the file's last acces timestamp
+* _Number_ `mtime`: the file's last modification timestamp
+* _Number_ `size`: the file's size. If it's a directory, the number of contained files, otherwise the file's size in bytes.
+* _Boolean_ `is_dir`: true if the file is a directory, false otherwise
+* `mime_type`: the file's MIME type
+
+If the file is a directory:
+* `mime_type`: the file's MIME type
 * ...
