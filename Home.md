@@ -28,6 +28,7 @@ After that, you can :
 * [List of all widgets](wiki/Widget)
 * [Javascript library's docs](wiki/JS library)
 * [Directory tree](wiki/Directory tree)
+* [HTTP API](wiki/HTTP API)
 
 # Contribute to Symbiose
 
