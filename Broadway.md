@@ -9,3 +9,7 @@ Broadway doesn't virtualize apps, it's a GTK backend (thus, it's faster). Instea
 You'll have to install Broadway on your server:
 * In Ubuntu: https://launchpad.net/~malizor/+archive/gtk-broadway
 * In Archlinux: https://aur.archlinux.org/packages/gtk3-broadway/
+
+# Enabling Broadway support in the webos
+
+Once installed, enable Broadway support 
