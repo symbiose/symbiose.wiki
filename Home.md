@@ -21,6 +21,7 @@ After that, you can :
 * [Add Google Drive support](wiki/Adding Google Drive support)
 * [Setup LDAP authentication](wiki/LDAP authentication)
 * [Configure user interfaces](wiki/User interfaces)
+* [Add Broadway support](wiki/Broadway) (to use your GTK apps right in the web desktop)
 
 # Create a Symbiose app
 
