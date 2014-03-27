@@ -22,6 +22,11 @@ First, start the Broadway server:
 broadwayd -a 0.0.0.0 -p 8080 :2
 ```
 
+Options:
+* `-a`: the bind adress
+* `-p`: the server port
+* `:2`: the display name
+
 Open a terminal **on your server**, and execute the following commands:
 ```bash
 export GDK_BACKEND=broadway
