@@ -15,12 +15,6 @@ You'll have to install Broadway on your server:
 * In Ubuntu: https://launchpad.net/~malizor/+archive/gtk-broadway
 * In Archlinux: https://aur.archlinux.org/packages/gtk3-broadway/
 
-# Enabling Broadway support in the webos
-
-Once installed, enable Broadway support.
-
-For the moment, you'll have to execute this command : `broadway`.
-
 # Running an app
 
 First, start the Broadway server:
@@ -37,3 +31,7 @@ export BROADWAY_DISPLAY=:2
 And execute the app you want to use, for example `gnome-calculator` or `soffice -writer`.
 
 Then, you should be able to access `http://localhost:8080` (replace the domain by yours).
+
+# Enabling Broadway support in the webos
+
+Once configured, enable Broadway support in the webos. For the moment, you'll have to execute this command **in a Symbiose terminal**: `broadway`.
