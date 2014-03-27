@@ -2,6 +2,11 @@
 
 Broadway doesn't virtualize apps, it's a GTK backend (thus, it's faster). Instead of rendering apps on the screen (with the X server/Wayland/...), it's streaming it via WebSockets (compressed, and only updated regions are refreshed).
 
+Ressources:
+* Official documentation: https://developer.gnome.org/gtk3/stable/broadwayd.html
+* World of Gnome article: http://worldofgnome.org/running-gtk-apps-on-web-with-node-broadway/
+* LinuxFr article (in French): http://linuxfr.org/users/ondex2/journaux/gtkhtml5-libreoffice-dans-le-cloud
+
 > This is an experimental technology! Use it carefuly!
 
 # Installing Broadway
@@ -12,4 +17,23 @@ You'll have to install Broadway on your server:
 
 # Enabling Broadway support in the webos
 
-Once installed, enable Broadway support 
+Once installed, enable Broadway support.
+
+For the moment, you'll have to execute this command : `broadway`.
+
+# Running an app
+
+First, start the Broadway server:
+```bash
+broadwayd -a 0.0.0.0 -p 8080 :2
+```
+
+Open a terminal **on your server**, and execute the following commands:
+```bash
+export GDK_BACKEND=broadway
+export BROADWAY_DISPLAY=:2
+```
+
+And execute the app you want to use, for example `gnome-calculator` or `soffice -writer`.
+
+Then, you should be able to access `http://localhost:8080` (replace the domain by yours).
