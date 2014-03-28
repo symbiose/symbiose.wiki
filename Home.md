@@ -30,7 +30,7 @@ After that, you can :
 
 # Contribute to Symbiose
 
-If you want to know more about Symbiose and contribute to this project, you can read the technical documentation. If you want to ask a question about the project. write to [emersion](https://github.com/emersion).
+If you want to know more about Symbiose and contribute to this project, you can read the technical documentation. If you want to ask a question about the project, write to [emersion](https://github.com/emersion).
 
 * [Translating](wiki/Translating)
 * [User interfaces](wiki/User interfaces)
