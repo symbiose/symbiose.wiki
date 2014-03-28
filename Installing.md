@@ -97,7 +97,7 @@ Symbiose can be configured to use a WebSocket server, which is faster than a cla
 
 If you use a shared server, maybe you won't be able to start the WebSocket server. But if you have installed Symbiose on your own server (or your computer) or on a dedicated server, you can enable the WebSocket server in _System preferences > WebSocket server > Configuration_.
 
-You will have also to change PHP sessions settings to store data on a Memcache server in order to let users have their own session. Edit the file `/etc/sessions.json` and change `handler="native"` to `handler="memcache"`.
+You will have also to change PHP sessions settings to store data on a Memcache server in order to let users have their own session. Edit the file `/etc/sessions.json` and change `"handler":"native"` to `"handler":"memcache"`.
 
 > A [PeerJS](http://peerjs.com/) server will be included soon in Symbiose by default. It will allow users to use real-time communication apps. For more information about the PeerJS server, please [read this article](PeerJS server).
 
