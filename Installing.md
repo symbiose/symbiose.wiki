@@ -19,6 +19,17 @@ If you have a SSH access on your server, you can clone the git repo :
 git clone git://github.com/symbiose/symbiose.git
 ```
 
+Building (optionnal)
+========
+
+> This step is optionnal, if you're hurried, you can skip it. ;-)
+
+The web desktop can be built using [Grunt](http://gruntjs.com). You will need Grunt in order to build Symbiose.
+
+You can build Symbiose in two modes:
+* **Dynamic**: default mode, enables all features available. You will need PHP in order to run the web desktop. To use this mode, run `grunt build`.
+* **Standalone**: output is just static HTML, CSS and JS files. You don't need any backend, but many features aren't available. To use this mode, run `grunt standalone`.
+
 Copying files to the server
 ===========================
 
