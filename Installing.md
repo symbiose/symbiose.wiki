@@ -30,6 +30,8 @@ You can build Symbiose in two modes:
 * **Dynamic**: default mode, enables all features available. You will need PHP in order to run the web desktop. To use this mode, run `grunt build`.
 * **Standalone**: output is just static HTML, CSS and JS files. You don't need any backend, but many features aren't available. To use this mode, run `grunt standalone`.
 
+Generated files are in `build/`.
+
 Copying files to the server
 ===========================
 
