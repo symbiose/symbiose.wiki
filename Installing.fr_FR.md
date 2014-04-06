@@ -26,10 +26,10 @@ Il vous suffit d'extraire l'archive téléchargée puis d'envoyer tous les fichi
 
 > **Attention !** Pour les utilisateurs d'un **serveur Web autre que Apache** (comme Nginx, Lighttp...), il faut **absolument** adapter la configuration du _.htaccess_ à celui-ci (en particulier la réécriture d'URL). Vous trouverez des exemples de configuration dans les fichiers portant le nom des serveurs Web à la racine.
 
-### Attribut les droits au serveur web:
+### Attribut les droits au serveur web
 
 Vous devez ensuite donner les droits de lecture et d'écriture des fichiers de webos à votre serveur web.
-Pour Apache, l'utilisateur associé est généralement `www-data`, mais certaines distributions Linux utilisent `apache` ou encore `www`.
+Pour Apache, l'utilisateur associé est généralement `www-data`, mais certaines distributions Linux utilisent `apache` ou encore `www` (pour savoir de quel utilisateur il s'agit, exécutez `ps aux | egrep '(apache|httpd)'`).
 
 Vous pouvez lui donner ces droits soit en utilisant les ACL (si votre serveur le supporte):
 ````bash
