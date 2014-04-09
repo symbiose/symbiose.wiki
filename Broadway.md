@@ -46,6 +46,9 @@ You should be able to run multiple instances of `broadwayd`, just be sure to use
 
 Once configured, enable Broadway support in the webos. For the moment, you'll have to execute this command **in a Symbiose terminal**: `broadway`.
 
+Options:
+* `-H` or `--host`: specify the host to connect to (e.g. `broadway --host http://example.com:8081`). Defaults to `http://localhost:8080`.
+
 # Change GTK theme
 
 You can change the GTK theme by editing `~/.config/gtk-3.0/settings.ini` (see http://worldofgnome.org/running-gtk-apps-on-web-with-node-broadway/ section _Theming_):
