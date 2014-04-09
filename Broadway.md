@@ -33,7 +33,10 @@ export GDK_BACKEND=broadway
 export BROADWAY_DISPLAY=:2
 ```
 
-And execute the app you want to use, for example `gnome-calculator` or `soffice -writer`.
+And execute the app you want to use, for example `gnome-calculator` or `soffice --writer` (LibreOffice).
+
+> To use LibreOffice, you must execute `export SAL_USE_VCLPLUGIN=gtk3` before running `soffice --writer`, in order to use GTK3.
+> See https://wiki.documentfoundation.org/Using_LibreOffice_in_a_Web_Browser
 
 Then, you should be able to access `http://localhost:8080` (replace the domain by yours).
 
