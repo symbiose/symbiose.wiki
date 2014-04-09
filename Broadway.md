@@ -40,6 +40,8 @@ And execute the app you want to use, for example `gnome-calculator` or `soffice 
 
 Then, you should be able to access `http://localhost:8080` (replace the domain by yours).
 
+You should be able to run multiple instances of `broadwayd`, just be sure to use a different port and display for each of them.
+
 # Enabling Broadway support in the webos
 
 Once configured, enable Broadway support in the webos. For the moment, you'll have to execute this command **in a Symbiose terminal**: `broadway`.
