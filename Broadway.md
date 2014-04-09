@@ -40,3 +40,16 @@ Then, you should be able to access `http://localhost:8080` (replace the domain b
 # Enabling Broadway support in the webos
 
 Once configured, enable Broadway support in the webos. For the moment, you'll have to execute this command **in a Symbiose terminal**: `broadway`.
+
+# Change GTK theme
+
+You can change the GTK theme by editing `~/.config/gtk-3.0/settings.ini` (see http://worldofgnome.org/running-gtk-apps-on-web-with-node-broadway/ section _Theming_):
+```ini
+[Settings]
+gtk-application-prefer-dark-theme=0
+gtk-theme-name=Adwaita
+```
+
+Assumed you have Adwaita theme installed (you can choose another e.g. Elementary if you want).
+
+Here are a full list of settings you can tweak: https://developer.gnome.org/gtk3/stable/GtkSettings.html#GtkSettings.properties
