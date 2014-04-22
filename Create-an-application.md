@@ -17,7 +17,7 @@ To start, you can create a Javascript file in your private folder with a text ed
 
 Next, you will have to [learn how to use widgets](How to use widgets). Then, try to [manipulate windows](Widget_window) and meet [Symbiose's widgets](Widget). You can also throw a glance to the [rest of the library](JS Library) which allows to manage communication with the server, files & users management and so on.
 
-You can [check out basic apps examples](Application examples).
+You can [check out basic apps examples](Application examples.fr_FR).
 
 To easily create interfaces you can [use X-Tags](X-Tags) which is useful to separate the interface and the app's logic.
 
