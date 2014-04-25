@@ -6,7 +6,7 @@ See [pages](wiki/_pages) for a list of all pages on this wiki.
 
 # Testing Symbiose
 
-If you don't know what is a WebOS, you can read the [short Symbiose's description](wiki/Introducing Symbiose).
+If you don't know what a WebOS is, you can read the [short Symbiose's description](wiki/Introducing Symbiose).
 
 To test Symbiose, go to [the official website](http://symbiose.fr.cr) and click on the demo link.
 
@@ -38,6 +38,6 @@ If you want to know more about Symbiose and contribute to this project, you can 
 * [Theming](wiki/Theming)
 * [Permissions](wiki/Permissions)
 
-By me a beer !
+Buy me a beer !
 
 [![Donate](https://www.paypalobjects.com/en_US/i/btn/btn_donate_LG.gif)](https://www.paypal.com/cgi-bin/webscr?cmd=_s-xclick&hosted_button_id=X8SVTRW8VFK7S)
