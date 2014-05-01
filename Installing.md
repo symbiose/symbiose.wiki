@@ -17,6 +17,7 @@ The second method is recommended because the webos is currently in beta.
 If you have a SSH access on your server, you can clone the git repo :
 ```bash
 git clone git://github.com/symbiose/symbiose.git
+cd symbiose
 ```
 
 Building (optionnal)
@@ -34,6 +35,9 @@ You can build Symbiose in two modes:
 * **Standalone**: output is just static HTML, CSS and JS files. You don't need any backend, but many features aren't available. To use this mode, run `grunt standalone`.
 
 Generated files are in `build/`.
+```shell
+cd build
+```
 
 Copying files to the server
 ===========================
@@ -47,12 +51,10 @@ For Apache, it's usually `www-data`, but some Linux distributions uses `apache`,
 
 You can do it either by using ACL (if your server supports it):
 ````bash
-cd symbiose
 setfacl -R -m d:u:www-data:rwX,u:www-data:rwX .
 ````
 or by defining apache as the owner of the files:
 ````bash
-cd symbiose
 chown -R www-data .
 ````
 > **Note:** Although set a 0777 file permission mode will resolve all your permissions problems,
