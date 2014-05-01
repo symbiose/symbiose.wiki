@@ -1,6 +1,16 @@
 Translate strings
 ===
 
+Translating with Transifex
+---
+
+Just go to https://www.transifex.com/projects/p/symbiose-webos/ and start translating. ;-)
+
+Translating directly files
+---
+
+Alternatively, you can edit directly files to translate.
+
 Firstly, you will have to translate strings in [`/usr/share/locale`](https://github.com/symbiose/symbiose/tree/master/usr/share/locale).
 
 Files must be copied from an existing translation (`/usr/share/locale/fr_FR`) to a new directory **/usr/share/locale/_localeName_**. The locale name is the same as on POSIX platforms (see https://en.wikipedia.org/wiki/Locale). For example, <em>en_AU</em> is for Australian English.
