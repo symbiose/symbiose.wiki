@@ -20,6 +20,7 @@ After that, you can :
 * [Configure user interfaces](wiki/User interfaces)
 * [Add Broadway support](wiki/Broadway) (to use your GTK apps right in the web desktop)
 * [Import users from Eyeos or Oneye](https://github.com/symbiose/eyeos2symbiose)
+* [Setup a proxy for the web browser](wiki/Proxy)
 
 # Create a Symbiose app
 
