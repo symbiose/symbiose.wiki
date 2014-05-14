@@ -49,7 +49,10 @@ You can unzip the downloaded archive and send all files to the server, e.g. with
 Then, you need to give read and write permissions on files to your web server user.
 For Apache, it's usually `www-data`, but some Linux distributions uses `apache`, `www` or `http` (to find out what user Apache is running as, execute `ps aux | egrep '(apache|httpd)'`).
 
-You can do it either by using ACL (if your server supports it):
+You can do it either by using ACL :
+
+`sudo apt-get install acl`
+
 ````bash
 setfacl -R -m d:u:www-data:rwX,u:www-data:rwX .
 ````
