@@ -123,9 +123,11 @@ And for php fpm server
 `echo "extension=memcache.so" | sudo tee /etc/php5/fpm/conf.d/memcache.ini`
 
 After Memcache is downloaded, you can check that it has been installed by searching for it:
+
 `ps aux | grep memcache`
 
 Additionally, you can see the memcache stats by typing:
+
 `echo "stats settings" | nc localhost 11211`
 
 > A [PeerJS](http://peerjs.com/) server will be included soon in Symbiose by default. It will allow users to use real-time communication apps. For more information about the PeerJS server, please [read this article](PeerJS server).
