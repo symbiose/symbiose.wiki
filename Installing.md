@@ -51,8 +51,9 @@ For Apache, it's usually `www-data`, but some Linux distributions uses `apache`,
 
 You can do it either by using ACL :
 
-`sudo apt-get install acl`
-
+````bash
+sudo apt-get install acl
+````
 ````bash
 setfacl -R -m d:u:www-data:rwX,u:www-data:rwX .
 ````
