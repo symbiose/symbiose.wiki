@@ -126,7 +126,8 @@ After Memcache is downloaded, you can check that it has been installed by search
 ps aux | grep memcache
 
 Additionally, you can see the memcache stats by typing:
-echo "stats settings" | nc localhost 11211
+
+> echo "stats settings" | nc localhost 11211
 
 > A [PeerJS](http://peerjs.com/) server will be included soon in Symbiose by default. It will allow users to use real-time communication apps. For more information about the PeerJS server, please [read this article](PeerJS server).
 
