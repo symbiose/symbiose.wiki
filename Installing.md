@@ -104,6 +104,30 @@ If you use a shared server, maybe you won't be able to start the WebSocket serve
 
 You will have also to change PHP sessions settings to store data on a Memcache server in order to let users have their own session. Edit the file `/etc/sessions.json` and change `"handler":"native"` to `"handler":"memcache"`.
 
+
+How To Install and Use Memcache 
+-------------------------------
+
+sudo apt-get install php5-memcache memcached php-pear netcat build-essential
+
+sudo pecl install memcache
+
+Say yes by pressing enter during the installation when you are asked if you would like to “Enable memcache session handler support? [yes] :”
+
+Once you have completed the installation of memcache with PECL, add memcached to memcache.ini:
+
+echo "extension=memcache.so" | sudo tee /etc/php5/conf.d/memcache.ini
+
+And for php fpm server 
+
+echo "extension=memcache.so" | sudo tee /etc/php5/fpm/conf.d/memcache.ini
+
+After Memcache is downloaded, you can check that it has been installed by searching for it:
+ps aux | grep memcache
+
+Additionally, you can see the memcache stats by typing:
+echo "stats settings" | nc localhost 11211
+
 > A [PeerJS](http://peerjs.com/) server will be included soon in Symbiose by default. It will allow users to use real-time communication apps. For more information about the PeerJS server, please [read this article](PeerJS server).
 
 And then ?
