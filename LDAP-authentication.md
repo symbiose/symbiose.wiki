@@ -1,5 +1,15 @@
 LDAP is available in Symbiose as an authentication provider.
 
+Installation
+===
+
+You'll have to install the LDAP library for PHP (`php5-ldap` for Debian/Ubuntu, https://www.archlinux.org/packages/extra/x86_64/php-ldap/ for Arch).
+
+Then, uncomment this line in your `php.ini`: 
+```
+extension=ldap.so
+```
+
 Configuration
 ===
 
