@@ -1,8 +1,11 @@
 `sudo apt-get install php5-memcache memcached php-pear netcat build-essential`
 
-> TODO: install memcache(d) using apt-get?
+> memcached it is part of program who make socket and cache memory.
 
-`sudo pecl install memcache`
+> 15:03   0:00 /usr/bin/memcached -m 64 -p 11211 -u memcache -l 127.0.0.1
+
+
+`sudo pecl install memcache`>  (part of php module who add php function for communicate with memcached program)
 
 Once you have completed the installation of memcache with PECL, add memcached to memcache.ini:
 
