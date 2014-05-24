@@ -6,6 +6,8 @@ Translating with Transifex
 
 Just go to https://www.transifex.com/projects/p/symbiose-webos/ and start translating. ;-)
 
+![Some stats](https://www.transifex.com/projects/p/symbiose-webos/chart/image_png)
+
 Translating directly files
 ---
 
