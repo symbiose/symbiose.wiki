@@ -16,6 +16,7 @@ You can install Symbiose on your own web server or locally (e.g. with Wamp). **R
 
 After that, you can :
 * [Add Google Drive support](wiki/Adding Google Drive support)
+* [Add Git support for file versionning](wiki/Git filesystem)
 * [Setup LDAP authentication](wiki/LDAP authentication)
 * [Configure user interfaces](wiki/User interfaces)
 * [Add Broadway support](wiki/Broadway) (to use your GTK apps right in the web desktop)
