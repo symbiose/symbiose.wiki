@@ -4,7 +4,7 @@ The filesystem is based on [Git](http://git-scm.com/).
 
 # Configuration
 
-The configuration is stored in `/etc/gitfs.json`. Here is an example:
+The configuration is stored in [`/etc/gitfs.json`](https://github.com/symbiose/symbiose/blob/master/etc/gitfs.json). Here is an example:
 
 ```json
 {
