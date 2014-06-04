@@ -18,7 +18,7 @@ The configuration is stored in [`/etc/gitfs.json`](https://github.com/symbiose/s
 * **enabled**: `true` to enable Git support
 * **gitCommand**: if `git` is not in your `$PATH`, specify the Git command here
 * **environmentVariables**: environment variables to set each time `git` is executed
-* **processTimeout**: sometimes Git operations can be long, especially when initializing a non-empty Git repository. You can here adjust the process timeout.
+* **processTimeout**: sometimes Git operations can be long, especially when initializing a non-empty Git repository. You can here adjust the process timeout (in seconds).
 
 # Usage
 
