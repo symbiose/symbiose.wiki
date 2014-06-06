@@ -13,6 +13,8 @@ URL: `/api`
 
 Be careful: you'll have to use the port as set in the configuration file.
 
+> The WebSocket server now uses [WAMP](http://wamp.ws/) (version 1). In order to be able to talk with the server, you will need [a WAMP-compatible WebSocket client](http://wamp.ws/implementations/wamp1/). To call the API, you can send a [`CALL` message](http://wamp.ws/spec/wamp1/#call_message) with call id `api.call`.
+
 ## Request data
 
 A request must contain these fields:
