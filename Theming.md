@@ -3,6 +3,9 @@ Themes are stored in `/usr/share/css/themes/` and `/usr/share/images/themes/`.
 Creating a theme
 ===
 
+> The easiest way to make a new theme is probably to copy another one from `/usr/share/css/themes/`, and edit `theme.xml` to change its properties.
+> If you still want to make a new theme from scratch, keep reading. ;-)
+
 Add your own directory in `/usr/share/css/themes/`. It must contain a file named `theme.xml` like this :
 ```xml
 <?xml version="1.0" encoding="UTF-8"?>
