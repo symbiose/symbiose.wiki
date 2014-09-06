@@ -36,3 +36,5 @@ The path contains:
 * `48/`: the icons size. Can be one of 16, 22, 24, 32, 64, 128, scalable. For scalable, all icons must be in SVG. Most comon sizes are 24, 64 and 128 (64 and 128 can be substituted by scalable for instance).
 * `status/error`: the icon name.
 * `.png`: can be one of `png` or `svg`.
+
+By convention, symbolic icons ends with `-symbolic`. E.g. a symbolic `status/error` icon will be `status/error-symbolic`.
