@@ -112,7 +112,7 @@ You will have also to change PHP sessions settings to store data on a Memcache s
 
 For more information on Memcache, see [Installing and configuring Memcache](Installing and configuring Memcache).
 
-A [PeerJS](http://peerjs.com/) server is now included by default in Symbiose. It will allow users to use real-time communication apps. For more information about the PeerJS server, please [read this article](PeerJS server).
+> A [PeerJS](http://peerjs.com/) server will be included soon in Symbiose by default. It will allow users to use real-time communication apps. For more information about the PeerJS server, please [read this article](PeerJS server).
 
 And then ?
 ----------
@@ -122,5 +122,4 @@ After that, you can :
 * [Add Git support for file versionning](Git filesystem)
 * [Configure LDAP authentication](LDAP authentication)
 * [Configure user interfaces](User interfaces)
-* [More information on the Websocket server](Websocket server)
 * [Add Broadway support](Broadway) (to use your GTK apps right in the web desktop)
