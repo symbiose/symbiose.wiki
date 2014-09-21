@@ -1,7 +1,7 @@
 A PHP Websocket server is included in Symbiose, with several endpoints:
 * An API endpoint to send almost all data through Websockets
 * A [PeerJS server](PeerJS server)
-* A normal HTTP server: you can browse directly to your server's URL in order to use Symbiose. Thus, when using the Websocket server, you don't need an additional port with another web server for normal HTTP requests.
+* A normal HTTP server: you can browse directly to your server's URL in order to use Symbiose. Thus, when using the Websocket server, you don't need an additional port with another web server for normal HTTP requests (e.g. Apache or Nginx).
 
 # Starting the server
 
@@ -12,3 +12,17 @@ You can start the Websocket server either automatically or manually.
 Requirements: an Unix-like OS, with `nohup` and `kill` available.
 
 Go to _System preferences > WebSocket server > Configuration_. Here you can change some settings such as the server port, and you can start the server.
+
+By default, the server will start on port 9000.
+
+Server logs are available in `/var/log/websocket-server.log`.
+
+## Start the server manually
+
+Sometimes, it is more convenient to start the server manually, just like a Node.js server for instance. You can do so by running this command:
+
+```shell
+php sbin/wsserver.php
+```
+
+You can now open `http://localhost:9000` to use Symbiose.
