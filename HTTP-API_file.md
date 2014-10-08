@@ -49,8 +49,7 @@ Errors:
 * _Number_ `mtime`: the file's last modification timestamp
 * _Number_ `size`: the file's size. If it's a directory, the number of contained files, otherwise the file's size in bytes.
 * _Boolean_ `is_dir`: true if the file is a directory, false otherwise
-* `mime_type`: the file's MIME type
 
-If the file is a directory:
+If the file is not a directory:
 * `mime_type`: the file's MIME type
 * ...
