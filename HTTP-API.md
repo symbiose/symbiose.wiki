@@ -41,5 +41,21 @@ You must specify a module name in your request. Each request will be processed b
 
 If you want to call a controller named `FileController`, the module name will be `file`. If you want to call a method named `executeGetContents`, the action name will be `getContents`.
 
+* **[applicationShortcut](HTTP-API_applicationShortcut)**: retrieve installed applications & categories
+* **[captcha](HTTP-API_captcha)**: get and check captchas
+* **[cmd](HTTP-API_cmd)**: execute commands
+* **[config](HTTP-API_config)**: manage applications configuration
+* **[confitureRepository](HTTP-API_confitureRepository)**: manage Confiture repositories
 * **[file](HTTP-API_file)**: manage files
+* **[firefoxMarketplace](HTTP-API_firefoxMarketplace)**: manage Firefox Marketplace repository
+* **[ftp](HTTP-API_ftp)**: manage FTP connections
+* **[git](HTTP-API_file)**: manage Git filesystems
+* **[localRepository](HTTP-API_localRepository)**: manage installed packages
+* **[peer](HTTP-API_peer)**: manage peers
+* **[server](HTTP-API_server)**: get data about the server
+* **[terminal](HTTP-API_terminal)**: manage terminals
+* **[theme](HTTP-API_theme)**: load themes
+* **[translation](HTTP-API_translation)**: get translations (i18n)
 * **[user](HTTP-API_user)**: manage registered users
+* **[userInterface](HTTP-API_userInterface)**: load user interfaces
+* **[webSocket](HTTP-API_webSocket)**: manage the Websocket server
