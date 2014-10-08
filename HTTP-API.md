@@ -2,6 +2,8 @@ In order to communicate with the server, the client sends requests to the server
 
 # Sending requests
 
+Each app in the webos is supposed to use [built-in functions](JS-library_servercall) to communicate with the server. **Use the HTTP API only if you're building an external app**, not working in Symbiose.
+
 ## HTTP requests
 
 * URL: `/api`
