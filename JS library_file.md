@@ -17,90 +17,129 @@ W.File.listDir('~', [function(files) { //We want to list files in the home folde
 
 Since [1.0alpha1](../releases/tag/1.0alpha1).
 
+Child of _[Webos.Model](JS library_model)_.
+
 # Methods
 
-* **hydrate**(_Object_ **data**) : Update file's data, and complete automatically missing data.
- * _Object_ **data** The new data.
-* **load**(_Webos.Callback_ **callback**) : Load this file's data.
- * _Webos.Callback_ **callback** The callback.
-* **rename**(_String_ **newName**, _Webos.Callback_ **callback**) : Rename this file.
- * _String_ **newName** The new name for the file.
- * _Webos.Callback_ **callback** The callback.
-* **remove**(_Webos.Callback_ **callback**) : Delete this file.
- * _Webos.Callback_ **callback** The callback.
-* **readAsText**(_Webos.Callback_ **callback**) : Read this file's content as text.
- * _Webos.Callback_ **callback** The callback.
-* **contents**(_Webos.Callback_ **callback**) : Get this file/directory's content.
- * _Webos.Callback_ **callback** The callback. If this file is a directory, an array of files will be provided.
+* **hydrate**(data) : Update file's data, and complete automatically missing data.
+ * _[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)_ **data** The new data.
+* **mountPoint**() : Get this file's mount point.
+  Returns: _[Webos.File.MountPoint](JS library_file.mountpoint)_ 
+* **matchesMimeType**(mimeType) : Check if a file matches a MIME type. Jockers `*` are supported.
+  Returns: _[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **mimeType** The MIME type to check.
+* **load**(callback) : Load this file's data.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **rename**(newName, callback) : Rename this file.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **newName** The new name for the file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **remove**(callback) : Delete this file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **readAsText**(callback) : Read this file's content as text.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **readAsBinary**(callback) : Read this file's content as base64-encoded string.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **readAsBlob**(callback) : Read this file's content as a blob.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **readAsDataUrl**(callback) : Read this file's content as a data URL.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **contents**(callback) : Get this file/directory's content.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback. If this file is a directory, an array of files will be provided.
 * **getContents**() : Get this file/directory's content.
-* **writeAsText**(_String_ **contents**, _Webos.Callback_ **callback**) : Write this file's content as text.
- * _String_ **contents** The new content for this file.
- * _Webos.Callback_ **callback** The callback.
-* **setContents**(_String_ **contents**, _Webos.Callback_ **callback**) : Write this file's content as text.
- * _String_ **contents** The new content for this file.
- * _Webos.Callback_ **callback** The callback.
-* **share**(_Webos.Callback_ **callback**) : Share this file and get the public URL.
- * _Webos.Callback_ **callback** The callback.
-* _Boolean_ **can**(_String_ **auth**) : Check if the user can execute a given action on this file.
- * _String_ **auth** The name of the authorization. Can be "read" or "write".
-* _Boolean_ **is**(_String_ **label**) : Check if this file has a given label.
- * _String_ **label** The label.
-* _Boolean_ **checkAuthorization**(_String_ **auth**, _Webos.Callback_ **callback**) : Check if the user can execute a given action on this file. Trigger an error if not.
- * _String_ **auth** The name of the authorization. Can be "read" or "write".
- * _Webos.Callback_ **callback** The callback.
-* **clearCache**() : Clear this file's cache.
+  Deprecated: Since 1.0 alpha 3, you are supposed to use Webos.File#contents()..
+* **writeAsText**(contents, callback) : Write this file's content as text.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **contents** The new content for this file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **writeAsBinary**(contents, callback) : Write this file's content as base 64 data.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **contents** The new content for this file, base64-encoded.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **writeAsDataUrl**(dataUrl, callback) : Write this file's content as data URL.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **dataUrl** The data URL.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **writeAsBlob**(blob, callback) : Write this file's content as a Blob.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _Blob_ **blob** The blob.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **setContents**(contents, callback) : Write this file's content as text.
+  Deprecated: Since 1.0 beta 1, use Webos.File#writeAsText()..
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **contents** The new content for this file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **share**(callback) : Share this file and get the public URL.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **sync**(callback) : Sync changed attributes with the server.
+  Returns: _[Webos.Operation](JS library_operation)_ 
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* **can**(auth) : Check if the user can execute a given action on this file.
+  Returns: _[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **auth** The name of the authorization. Can be "read" or "write".
+* **is**(label) : Check if this file has a given label.
+  Returns: _[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **label** The label.
+* **checkAuthorization**(auth, callback) : Check if the user can execute a given action on this file. Trigger an error if not.
+  Returns: _[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **auth** The name of the authorization. Can be "read" or "write".
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
 
 # Static methods
 
-* _Webos.File_ Webos.File.**get**(_String|Webos.File_ **file**, _Object_ **[data]**, _Boolean_ **[disableCache]**) : Get a file.
- * _String|Webos.File_ **file** The path to the file.
- * _Object_ **[data]** The file's data.
- * _Boolean_ **[disableCache]** If set to true, the file will not be stored in the cache.
-* Webos.File.**load**(_String|Webos.File_ **path**, _Webos.Callback_ **callback**) : Load a file's metadata.
- * _String|Webos.File_ **path** The path to the file.
- * _Webos.Callback_ **callback** The callback.
-* Webos.File.**listDir**(_String|Webos.File_ **path**, _Webos.Callback_ **callback**) : List a directory's files.
- * _String|Webos.File_ **path** The path to the directory.
- * _Webos.Callback_ **callback** The callback.
-* Webos.File.**createFile**(_String|Webos.File_ **path**, _Webos.Callback_ **callback**) : Create an empty file.
- * _String|Webos.File_ **path** The path to the new file.
- * _Webos.Callback_ **callback** The callback.
-* Webos.File.**createFolder**(_String|Webos.File_ **path**, _Webos.Callback_ **callback**) : Create a new folder.
- * _String|Webos.File_ **path** The path to the new folder.
- * _Webos.Callback_ **callback** The callback.
-* Webos.File.**copy**(_Webos.File|String_ **source**, _Webos.File|String_ **dest**, _Webos.Callback_ **callback**) : Copy a file.
- * _Webos.File|String_ **source** The source file.
- * _Webos.File|String_ **dest** The destination file.
- * _Webos.Callback_ **callback** The callback.
-* Webos.File.**move**(_Webos.File|String_ **source**, _Webos.File|String_ **dest**, _Webos.Callback_ **callback**) : Move a file.
- * _Webos.File|String_ **source** The source file.
- * _Webos.File|String_ **dest** The destination file.
- * _Webos.Callback_ **callback** The callback.
-* Webos.File.**SearchResultItem**(_object_ **data**, _String|Webos.File_ **file**) : A search result item.
+* _[Webos.File](JS library_file)_ Webos.File.**get**(file, [data], [disableCache]) : Get a file.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **file** The path to the file.
+ * _[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)_ **[data]** The file's data.
+ * _[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)_ **[disableCache]** If set to true, the file will not be stored in the cache.
+* Webos.File.**load**(path, callback) : Load a file's metadata.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **path** The path to the file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* Webos.File.**listDir**(path, callback) : List a directory's files.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **path** The path to the directory.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* Webos.File.**createFile**(path, callback) : Create an empty file.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **path** The path to the new file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* Webos.File.**createFolder**(path, callback) : Create a new folder.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **path** The path to the new folder.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* Webos.File.**copy**(source, dest, callback) : Copy a file.
+ * _[Webos.File](JS library_file)|[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **source** The source file.
+ * _[Webos.File](JS library_file)|[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **dest** The destination file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* Webos.File.**move**(source, dest, callback) : Move a file.
+ * _[Webos.File](JS library_file)|[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **source** The source file.
+ * _[Webos.File](JS library_file)|[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **dest** The destination file.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* Webos.File.**SearchResultItem**(data, file) : A search result item.
  * _object_ **data** The result data.
- * _String|Webos.File_ **file** The file.
-* _Webos.Operation_ Webos.File.**search**(_object_ **options**, _Webos.Callback_ **callback**) : Search files.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **file** The file.
+* _[Webos.Operation](JS library_operation)_ Webos.File.**search**(options, callback) : Search files.
  * _object_ **options** Search's options.
- * _Webos.Callback_ **callback** The callback.
-* _Boolean_ Webos.File.**isCached**(_String|Webos.File_ **path**) : Check if a file is in the cache.
- * _String|Webos.File_ **path** The path to the file.
-* Webos.File.**clearCache**(_String|Webos.File_ **[path]**, _Boolean_ **[clearParentCache]**) : Clear the cache.
- * _String|Webos.File_ **[path]** If specified, only the corresponding file's cache will be cleared.
- * _Boolean_ **[clearParentCache]** If set to true, the parent's cache will also be cleared.
-* _String_ Webos.File.**cleanPath**(_String_ **path**) : Clean a path.
- * _String_ **path** The path to clean.
-* _String_ Webos.File.**bytesToSize**(_Number_ **bytes**) : Convert a size in bytes to a human-readable file size (e.g. 1024 -> 1 Kio).
- * _Number_ **bytes** The size to convert.
-* Webos.File.**mount**(_Webos.File.MountPoint_ **point**, _Webos.Callback_ **callback**) : Mount a device.
- * _Webos.File.MountPoint_ **point** The mount point.
- * _Webos.Callback_ **callback** The callback.
-* _Object_ Webos.File.**mountedDevices**() : Get a list of mounted devices.
-* _Webos.File.MountPoint_ Webos.File.**getMountData**(_String_ **local**) : Get a specific mount point, giving its local path.
- * _String_ **local** The mount point's local path.
-* Webos.File.**umount**(_Webos.File.MountPoint_ **point**) : Umount a device.
- * _Webos.File.MountPoint_ **point** The mount point.
-* Webos.File.**registerDriver**(_String_ **driverName**, _Object_ **data**) : Register a new file driver.
- * _String_ **driverName** The driver's name.
- * _Object_ **data** The driver's data.
-* _Object_ Webos.File.**getDriverData**(_String_ **driverName**) : Get a driver's data, giving its name.
- * _String_ **driverName** The driver's name.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* _[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)_ Webos.File.**isCached**(path) : Check if a file is in the cache.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **path** The path to the file.
+* Webos.File.**clearCache**([path], [clearParentCache]) : Clear the cache.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)|[Webos.File](JS library_file)_ **[path]** If specified, only the corresponding file's cache will be cleared.
+ * _[Boolean](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Boolean)_ **[clearParentCache]** If set to true, the parent's cache will also be cleared.
+* _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ Webos.File.**beautifyPath**(path) : Beautify a path.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **path** The path to beautify.
+* _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ Webos.File.**cleanPath**(path) : Clean a path.
+  Deprecated: Use Webos.File.beautifyPath() instead..
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **path** The path to clean.
+* _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ Webos.File.**bytesToSize**(bytes) : Convert a size in bytes to a human-readable file size (e.g. 1024 -> 1 Kio).
+ * _[Number](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Number)_ **bytes** The size to convert.
+* Webos.File.**mount**(point, callback) : Mount a device.
+ * _[Webos.File.MountPoint](JS library_file.mountpoint)_ **point** The mount point.
+ * _[Webos.Callback](JS library_callback)_ **callback** The callback.
+* _[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)_ Webos.File.**mountedDevices**() : Get a list of mounted devices.
+* _[Webos.File.MountPoint](JS library_file.mountpoint)_ Webos.File.**getMountData**(local) : Get a specific mount point, giving its local path.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **local** The mount point's local path.
+* Webos.File.**umount**(point) : Umount a device.
+ * _[Webos.File.MountPoint](JS library_file.mountpoint)_ **point** The mount point.
+* Webos.File.**registerDriver**(driverName, data) : Register a new file driver.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **driverName** The driver's name.
+ * _[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)_ **data** The driver's data.
+* _[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)_ Webos.File.**getDriverData**(driverName) : Get a driver's data, giving its name.
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **driverName** The driver's name.

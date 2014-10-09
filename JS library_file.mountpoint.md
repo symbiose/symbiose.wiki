@@ -2,16 +2,23 @@ A mount point.
 
 Since [1.0beta1](../releases/tag/1.0beta1).
 
+Child of _[Webos.Model](JS library_model)_.
+
 # Methods
 
-* _String_ **local**() : Get the local path.
-* **setData**(_Object_ **data**) : Set this mount point's data.
- * _Object_ **data** The mount point's data.
-* _Object_ **data**() : Get this mount point's data.
-* _String_ **getRelativePath**(_String_ **path**) : Build a path relative to this mount point's local path from an absolute path.
- * _String_ **path** The absolute path.
-* _String_ **getWebosPath**(_String_ **path**) : Build an absolute path from a path relative to this mount point's local path.
- * _String_ **path** The path, relative to this mount point's local path.
+* **local**() : Get the local path.
+  Returns: _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ 
+* **setData**(data) : Set this mount point's data.
+ * _[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)_ **data** The mount point's data.
+* **data**() : Get this mount point's data.
+  Returns: _[Object](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/Object)_ 
+* **getRelativePath**(path) : Build a path relative to this mount point's local path from an absolute path.
+  Returns: _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **path** The absolute path.
+* **getWebosPath**(path) : Build an absolute path from a path relative to this mount point's local path.
+  Returns: _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ 
+ * _[String](https://developer.mozilla.org/en-US/docs/Web/JavaScript/Reference/Global_Objects/String)_ **path** The path, relative to this mount point's local path.
 
 # Static methods
 
+_This class hasn't any static method._
