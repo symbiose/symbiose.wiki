@@ -4,7 +4,7 @@ Core
 ===
 
 * [Webos.Cmd](JS library_cmd) - Camane commands
-* [Webos.Css](JS library_css) - Manage stylesheets
+* [Webos.Stylesheet](JS library_stylesheet) - Manage stylesheets
 * [Webos.File](JS library_file) - Manage files and folders
 * [Webos.Process](JS library_process) - Manage processes
 * [Webos.Script](JS library_script) - Manage scripts
