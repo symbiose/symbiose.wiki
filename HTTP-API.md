@@ -9,13 +9,6 @@ Each app in the webos is supposed to use [built-in functions](JS-library_serverc
 * URL: `/api`
 * Method: POST
 
-## Batch HTTP requests
-
-Batching allows you to pass instructions for several operations in a single HTTP request.
-
-* URL: `/api/group`
-* Method: POST
-
 ## WebSockets
 
 URL: `/api/ws`
@@ -34,6 +27,18 @@ A request must contain these fields:
 A request can contain these fields too:
 * `user`: the username which will be used to execute the request
 * `password`: the user's password (only if `user` is provided)
+
+## Batch HTTP requests
+
+Batching allows you to pass instructions for several operations in a single HTTP request.
+
+* URL: `/api/group`
+* Method: POST
+
+Required fields:
+
+* `groupped`: must be set to `true`
+* `data`: contains a JSON-encoded array of requests
 
 # Receiving responses
 
