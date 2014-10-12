@@ -9,6 +9,13 @@ Each app in the webos is supposed to use [built-in functions](JS-library_serverc
 * URL: `/api`
 * Method: POST
 
+## Batch HTTP requests
+
+Batching allows you to pass instructions for several operations in a single HTTP request.
+
+* URL: `/api/group`
+* Method: POST
+
 ## WebSockets
 
 URL: `/api/ws`
