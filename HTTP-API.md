@@ -11,7 +11,7 @@ Each app in the webos is supposed to use [built-in functions](JS-library_serverc
 
 ## WebSockets
 
-URL: `/api`
+URL: `/api/ws`
 
 Be careful: you'll have to use the port as set in the configuration file.
 
