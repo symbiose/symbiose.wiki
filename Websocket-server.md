@@ -22,7 +22,13 @@ Server logs are available in `/var/log/websocket-server.log`.
 Sometimes, it is more convenient to start the server manually, just like a Node.js server for instance. You can do so by running this command:
 
 ```shell
-php sbin/wsserver.php
+php sbin/server.php
 ```
 
 You can now open `http://localhost:9000` to use Symbiose.
+
+# Configuration
+
+All configuration is stored in [`/etc/websocket-server.json`](https://github.com/symbiose/symbiose/blob/master/etc/websocket-server.json). You can set `hostname` to `*` to allow any origin.
+
+You can override the server port when launching the server : `php sbin/server.php -p 8080`
