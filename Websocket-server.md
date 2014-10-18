@@ -33,6 +33,6 @@ All configuration is stored in [`/etc/websocket-server.json`](https://github.com
 
 You can override the server port when launching the server : `php sbin/server.php -p 8080`
 
-## SSL support
+# SSL support
 
 SSL is not supported for now. Nevertheless, you can use a reverse proxy to enable SSL. Here is an example with Nginx: https://stackoverflow.com/questions/22493646/ratchet-nginx-ssl-secure-websocket
