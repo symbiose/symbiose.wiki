@@ -41,7 +41,7 @@ It's also possible with Apache: https://www.digitalocean.com/community/tutorials
 
 ## Node.js reverse proxy
 
-Uses `http-proxy`.
+Uses [`http-proxy`](https://github.com/nodejitsu/node-http-proxy).
 
 ```js
 var fs = require('fs');
