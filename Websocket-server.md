@@ -36,3 +36,5 @@ You can override the server port when launching the server : `php sbin/server.ph
 # SSL support
 
 SSL is not supported for now. Nevertheless, you can use a reverse proxy to enable SSL. Here is an example with Nginx: https://stackoverflow.com/questions/22493646/ratchet-nginx-ssl-secure-websocket
+
+It's also possible with Apache: https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension
