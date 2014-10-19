@@ -67,3 +67,8 @@ Generating certificates:
 openssl req -newkey rsa:2048 -days 730 -x509 -nodes -keyout certificate.key -out certificate.cert
 cat certificate.cert certificate.key  > certificate.pem
 ```
+
+Installing `http-proxy`:
+```shell
+npm install http-proxy
+```
