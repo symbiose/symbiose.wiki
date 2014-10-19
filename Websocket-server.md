@@ -38,3 +38,32 @@ You can override the server port when launching the server : `php sbin/server.ph
 SSL is not supported for now. Nevertheless, you can use a reverse proxy to enable SSL. Here is an example with Nginx: https://stackoverflow.com/questions/22493646/ratchet-nginx-ssl-secure-websocket
 
 It's also possible with Apache: https://www.digitalocean.com/community/tutorials/how-to-use-apache-http-server-as-reverse-proxy-using-mod_proxy-extension
+
+## Node.js reverse proxy
+
+Uses `http-proxy`.
+
+```js
+var fs = require('fs');
+var httpProxy = require('http-proxy');
+
+httpProxy.createServer({
+  target: {
+    host: 'localhost',
+    port: 9000
+  },
+  ssl: {
+    key: fs.readFileSync('certificate.pem', 'utf8'),
+    cert: fs.readFileSync('certificate.pem', 'utf8')
+  },
+  ws: true
+}).listen(3000);
+
+console.log('Proxy listening on port 3000');
+```
+
+Generating certificates:
+```shell
+openssl req -newkey rsa:2048 -days 730 -x509 -nodes -keyout certificate.key -out certificate.cert
+cat certificate.cert certificate.key  > certificate.pem
+```
