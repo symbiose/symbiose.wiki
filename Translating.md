@@ -8,6 +8,8 @@ Just go to https://www.transifex.com/projects/p/symbiose-webos/ and start transl
 
 ![Some stats](https://www.transifex.com/projects/p/symbiose-webos/chart/image_png)
 
+Then, you can update the webos's translations files by running `grunt transifex`.
+
 Translating directly files
 ---
 
