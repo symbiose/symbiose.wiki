@@ -1,12 +1,19 @@
 This page is a guide to install Symbiose on your own web server.
 
-Requirements
-============
+# Requirements
 
 See the [README file](../blob/master/README.md#software-requirements) for requirements.
 
-Downloading
-===========
+# Automatic installation
+
+Run the following command:
+```bash
+curl -sS https://symbiose.github.io/symbiose-installer/installer.sh | sh
+```
+
+# Manual installation
+
+## Downloading
 
 Symbiose can be downloaded on Github. You can :
 * Download a precise version, by selecting it [in tags](../tags).
@@ -20,8 +27,7 @@ git clone git://github.com/symbiose/symbiose.git
 cd symbiose
 ```
 
-Building (optionnal)
-========
+## Building (optionnal)
 
 > This step is optionnal, if you're hurried, you can skip it. ;-)
 
@@ -39,8 +45,7 @@ Generated files are in `build/`.
 cd build
 ```
 
-Copying files to the server
-===========================
+## Copying files to the server
 
 You can unzip the downloaded archive and send all files to the server, e.g. with [FTP](http://en.wikipedia.org/wiki/fr:File_Transfer_Protocol) using [_Filezilla_](https://filezilla-project.org/).
 
@@ -68,11 +73,9 @@ it's generally considered as a bad practice and can potentially lead to security
 
 Now, you should be able to load the webos with your favorite web browser.
 
-Configuration
-=============
+# Configuration
 
-Users
------
+## Users
 
 By default, Symbiose includes two users :
 * **demo** (password : _demo_) - can update his files but can't do anything else.
@@ -82,13 +85,11 @@ By default, Symbiose includes two users :
 
 You can add/remove users with the _System preferences_ app.
 
-Quotas, limits
---------------
+## Quotas, limits
 
 By default, registration is opened to everyone and there is no quota for disk usage. You can edit these settings in the _System preferences_ app.
 
-E-mails
--------
+## E-mails
 
 By default, Symbiose cannot send e-mails. If you want to enable this feature (e.g. to allow password resetting by e-mail), edit `/etc/email.json` and set `enable` to `true`:
 ```json
@@ -101,8 +102,7 @@ By default, Symbiose cannot send e-mails. If you want to enable this feature (e.
 
 `delay` is the minimal delay between two e-mails for each e-mail address, `from` is the e-mail sender.
 
-WebSocket server
-----------------
+## WebSocket server
 
 Symbiose can be configured to use a WebSocket server, which is faster than a classic Web server. Moreover, with a WebSocket server, you will be able to create/use an instant messaging app/Skype-like app/screencasting app like Empathy.
 
@@ -114,8 +114,7 @@ For more information on Memcache, see [Installing and configuring Memcache](Inst
 
 A [PeerJS](http://peerjs.com/) server is now included by default in Symbiose. It will allow users to use real-time communication apps. For more information about the PeerJS server, please [read this article](PeerJS server).
 
-And then ?
-----------
+## And then?
 
 After that, you can :
 * [Add Google Drive support](Adding Google Drive support)
