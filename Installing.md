@@ -31,14 +31,14 @@ cd symbiose
 
 > This step is optionnal, if you're hurried, you can skip it. ;-)
 
-The web desktop can be built using [Grunt](http://gruntjs.com). You will need Grunt in order to build Symbiose. You will also need to install dependencies (see http://gruntjs.com/getting-started#working-with-an-existing-grunt-project for more information):
+The web desktop can be built using [Grunt](http://gruntjs.com). You will need to install dependencies (see http://gruntjs.com/getting-started#working-with-an-existing-grunt-project for more information):
 ```shell
 npm install
 ```
 
 You can build Symbiose in two modes:
-* **Dynamic**: default mode, enables all features available. You will need PHP in order to run the web desktop. To use this mode, run `grunt build`.
-* **Standalone**: output is just static HTML, CSS and JS files. You don't need any backend, but many features aren't available. To use this mode, run `grunt standalone`.
+* **Dynamic**: default mode, enables all features available. You will need PHP in order to run the web desktop. To use this mode, run `npm run-script build`.
+* **Standalone**: output is just static HTML, CSS and JS files. You don't need any backend, but many features aren't available. To use this mode, run `npm run-script standalone`.
 
 Generated files are in `build/`.
 ```shell
