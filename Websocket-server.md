@@ -27,6 +27,8 @@ php sbin/server.php
 
 You can now open `http://localhost:9000` to use Symbiose.
 
+You can override the server port when launching the server : `php sbin/server.php -p 8080`.
+
 # Configuration
 
 All configuration is stored in [`/etc/websocket-server.json`](https://github.com/symbiose/symbiose/blob/master/etc/websocket-server.json). Available options:
@@ -36,8 +38,6 @@ All configuration is stored in [`/etc/websocket-server.json`](https://github.com
 * `hostname`: allowed origin. Set to `*` to allow any origin.
 * `port`: the websocket server port. Defaults to `9000`. Set to `null` to detect the port from the URL.
 * `protocol`: the server protocol, can be `ws` or `wss` for a secure connection. Set to `null` to detect the protocol from the URL.
-
-You can override the server port when launching the server : `php sbin/server.php -p 8080`
 
 # SSL support
 
