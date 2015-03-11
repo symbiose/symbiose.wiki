@@ -1,4 +1,4 @@
-> **_Page translated to English by [Jack Mawer](https://github.com/jackmawer)_**
+> **_Page translated to English by [Jack](https://github.com/jackmawer)_**
 
 You can create an application for the command line using either Javascript or PHP. However, it is advisable to use Javascript when possible for security reasons.
 
