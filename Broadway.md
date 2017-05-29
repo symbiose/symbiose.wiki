@@ -67,7 +67,7 @@ You can find logs in:
 * `/var/log/broadway-server.log` for the server
 * `/var/log/broadway-apps.log` for GTK3 apps
 
-# Change GTK theme (optionnal)
+# Change GTK theme (optional)
 
 You can change the GTK theme by editing `~/.config/gtk-3.0/settings.ini` (see http://worldofgnome.org/running-gtk-apps-on-web-with-node-broadway/ section _Theming_):
 ```ini
