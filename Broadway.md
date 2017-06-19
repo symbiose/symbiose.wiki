@@ -1,13 +1,13 @@
-**Brodway** enables you to use your GTK apps right in the web desktop.
+**Broadway** enables you to use your GTK apps right in the web desktop.
 
 Broadway doesn't virtualize apps, it's a GTK backend (thus, it's faster). Instead of rendering apps on the screen (with the X server/Wayland/other), it's streaming it via WebSockets (compressed, and only updated regions are refreshed).
 
-Ressources:
+Resources:
 * Official documentation: https://developer.gnome.org/gtk3/stable/broadwayd.html
 * World of Gnome article: http://worldofgnome.org/running-gtk-apps-on-web-with-node-broadway/
 * LinuxFr article (in French): http://linuxfr.org/users/ondex2/journaux/gtkhtml5-libreoffice-dans-le-cloud
 
-> This is an experimental technology! Use it carefuly!
+> This is an experimental technology! Use it carefully!
 
 # Installing Broadway
 
@@ -27,7 +27,7 @@ broadwayd -a 0.0.0.0 -p 8080 :2
 ```
 
 Options:
-* `-a`: the bind adress
+* `-a`: the bind address
 * `-p`: the server port
 * `:2`: the display name
 
